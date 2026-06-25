@@ -49,7 +49,6 @@ body {
     transition: background 0.3s ease;
 }
 
-/* Header */
 header {
     background: var(--bg-header);
     padding: 15px 20px;
@@ -163,7 +162,6 @@ header::before {
     border: 2px solid #000;
 }
 
-/* Contenedor Principal */
 .main-container {
     max-width: 1400px;
     margin: 0 auto;
@@ -175,7 +173,6 @@ header::before {
     position: relative;
 }
 
-/* Panel lateral */
 .side-panel {
     position: fixed;
     top: 0;
@@ -333,7 +330,6 @@ header::before {
     font-size: 1rem;
 }
 
-/* Personaje */
 .character-section {
     position: sticky;
     top: 20px;
@@ -374,7 +370,6 @@ header::before {
     object-fit: cover;
 }
 
-/* Ondas de voz cuando habla */
 .talking-waves {
     position: absolute;
     bottom: 0;
@@ -455,7 +450,6 @@ header::before {
     50% { transform: translateY(-8px); }
 }
 
-/* Botón de Micrófono */
 .mic-button {
     margin-top: 20px;
     background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
@@ -490,11 +484,11 @@ header::before {
 }
 
 @keyframes pulse {
-    0%, 100% { 
+    0%, 100% {
         box-shadow: 0 6px 12px rgba(0, 184, 148, 0.3);
         transform: scale(1);
     }
-    50% { 
+    50% {
         box-shadow: 0 6px 25px rgba(0, 184, 148, 0.6);
         transform: scale(1.03);
     }
@@ -522,7 +516,6 @@ header::before {
     50% { opacity: 0.7; }
 }
 
-/* Stats */
 .stats {
     display: flex;
     justify-content: space-around;
@@ -547,7 +540,6 @@ header::before {
     color: var(--text-secondary);
 }
 
-/* Chat */
 .chat-section {
     background: var(--bg-card);
     border-radius: 30px;
@@ -579,7 +571,6 @@ header::before {
     font-size: 1rem;
 }
 
-/* Mensajes */
 .messages-container {
     flex: 1;
     overflow-y: auto;
@@ -715,7 +706,6 @@ header::before {
     color: white;
 }
 
-/* Input */
 .input-container {
     display: flex;
     gap: 8px;
@@ -765,27 +755,6 @@ header::before {
     cursor: not-allowed;
 }
 
-/* Botón detener */
-.stop-btn {
-    position: absolute;
-    top: 100px;
-    right: 40px;
-    background: var(--accent-red);
-    color: white;
-    border: none;
-    padding: 10px 20px;
-    border-radius: 25px;
-    cursor: pointer;
-    font-weight: 600;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    z-index: 10;
-    animation: slideIn 0.3s ease;
-    box-shadow: 0 4px 8px var(--shadow);
-}
-
-/* Welcome */
 .welcome-message {
     text-align: center;
     padding: 30px 15px;
@@ -825,7 +794,6 @@ header::before {
     transform: translateY(-2px);
 }
 
-/* Typing indicator */
 .typing-indicator {
     padding: 12px 16px;
     background: var(--message-bot);
@@ -853,7 +821,6 @@ header::before {
     30% { transform: translateY(-8px); }
 }
 
-/* FAB mic para móvil */
 .fab-mic {
     display: none;
     position: fixed;
@@ -871,6 +838,7 @@ header::before {
     align-items: center;
     justify-content: center;
     transition: all 0.3s ease;
+    font-size: 1.5rem;
 }
 
 .fab-mic.listening {
@@ -878,7 +846,6 @@ header::before {
     animation: pulse 1.5s infinite;
 }
 
-/* Footer */
 footer {
     text-align: center;
     padding: 25px 20px;
@@ -887,7 +854,6 @@ footer {
     font-size: 0.9rem;
 }
 
-/* Overlay */
 .overlay {
     display: none;
     position: fixed;
@@ -903,7 +869,6 @@ footer {
     display: block;
 }
 
-/* Toast */
 .toast {
     position: fixed;
     bottom: 30px;
@@ -925,16 +890,12 @@ footer {
     transform: translateX(-50%) translateY(0);
 }
 
-/* ============================================
-   RESPONSIVE - MÓVIL
-   ============================================ */
 @media (max-width: 968px) {
     .main-container {
         grid-template-columns: 1fr;
         padding: 15px 10px;
         gap: 15px;
     }
-    
     .character-section {
         position: fixed;
         top: 0;
@@ -947,63 +908,50 @@ footer {
         display: none;
         overflow-y: auto;
     }
-    
     .character-section.mobile-open {
         display: block;
     }
-    
     .character-container {
         max-width: 400px;
         margin: 0 auto;
     }
-    
     .chat-section {
         height: calc(100vh - 140px);
         min-height: auto;
         padding: 20px 15px;
         border-radius: 20px;
     }
-    
     .section-title {
         font-size: 1.4rem;
     }
-    
     .section-subtitle {
         font-size: 0.9rem;
         margin-bottom: 15px;
     }
-    
     .logo {
         font-size: 1.8rem;
     }
-    
     .title {
         font-size: 0.9rem;
     }
-    
     header {
         padding: 10px 15px;
     }
-    
     .icon-btn {
         width: 40px;
         height: 40px;
         font-size: 1.1rem;
     }
-    
     .message-content {
         max-width: 85%;
         font-size: 0.95rem;
     }
-    
     .mic-button {
-        display: none; /* Ocultamos el botón grande en móvil, usamos FAB */
+        display: none;
     }
-    
     .fab-mic {
         display: flex;
     }
-    
     .chat-header-mobile {
         display: flex;
         align-items: center;
@@ -1012,7 +960,6 @@ footer {
         padding-bottom: 10px;
         border-bottom: 1px solid var(--border-color);
     }
-    
     .mobile-menu-btn {
         background: var(--accent);
         color: white;
@@ -1023,61 +970,42 @@ footer {
         font-size: 1.3rem;
         cursor: pointer;
     }
-    
     .chat-title-mobile {
         font-weight: 700;
         color: var(--text-primary);
         font-size: 1.1rem;
     }
-    
-    .stop-btn {
-        top: auto;
-        bottom: 100px;
-        right: 20px;
-        left: 20px;
-        justify-content: center;
-    }
-    
     .input-container {
         padding: 6px;
     }
-    
     .chat-input {
         padding: 10px 15px;
-        font-size: 16px; /* Evita zoom en iOS */
+        font-size: 16px;
     }
-    
     .send-btn {
         padding: 10px 18px;
         font-size: 0.95rem;
     }
-    
     .send-btn span:first-child {
-        display: none; /* Oculta "Enviar" en móvil, solo ícono */
+        display: none;
     }
-    
     .quick-question {
         font-size: 0.85rem;
         padding: 8px 12px;
     }
-    
     .messages-container {
         margin-bottom: 10px;
         padding: 10px;
     }
-    
     .side-panel {
         max-width: 100%;
     }
-    
     .stat-number {
         font-size: 1.3rem;
     }
-    
     .character-placeholder {
         height: 300px;
     }
-    
     .speech-bubble {
         font-size: 0.8rem;
         padding: 8px 12px;
@@ -1089,21 +1017,17 @@ footer {
     .logo {
         font-size: 1.5rem;
     }
-    
     .title {
         font-size: 0.8rem;
     }
-    
     .header-actions {
         gap: 5px;
     }
-    
     .icon-btn {
         width: 36px;
         height: 36px;
         font-size: 1rem;
     }
-    
     .badge {
         width: 18px;
         height: 18px;
@@ -1111,16 +1035,13 @@ footer {
     }
 }
 
-/* Safe area para iPhone con notch */
 @supports (padding-top: env(safe-area-inset-top)) {
     header {
         padding-top: calc(15px + env(safe-area-inset-top));
     }
-    
     .fab-mic {
         bottom: calc(90px + env(safe-area-inset-bottom));
     }
-    
     .input-container {
         padding-bottom: calc(8px + env(safe-area-inset-bottom));
     }
