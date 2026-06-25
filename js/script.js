@@ -32,824 +32,564 @@ const bibliaDB = {
         "1 juan 4:8": { referencia: "1 Juan 4:8", texto: "El que no ama, no ha conocido a Dios; porque Dios es amor." },
         "1 juan 1:9": { referencia: "1 Juan 1:9", texto: "Si confesamos nuestros pecados, él es fiel y justo para perdonar nuestros pecados, y limpiarnos de toda maldad." },
         "isaias 40:31": { referencia: "Isaías 40:31", texto: "pero los que esperan a Jehová tendrán nuevas fuerzas; levantarán alas como las águilas; correrán, y no se cansarán; caminarán, y no se fatigarán." },
-        "filipenses 4:6-7": { referencia: "Filipenses 4:6-7", texto: "Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios en toda oración y ruego, con acción de gracias. Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos en Cristo Jesús." }
+        "filipenses 4:6-7": { referencia: "Filipenses 4:6-7", texto: "Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios en toda oración y ruego, con acción de gracias. Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos en Cristo Jesús." },
+        "salmos 91:1-2": { referencia: "Salmos 91:1-2", texto: "El que habita al abrigo del Altísimo morará bajo la sombra del Omnipotente. Diré yo a Jehová: Esperanza mía, y castillo mío; mi Dios, en quien confiaré." },
+        "salmos 34:18": { referencia: "Salmos 34:18", texto: "Cercano está Jehová a los quebrantados de corazón; y salva a los contritos de espíritu." },
+        "mateo 6:33": { referencia: "Mateo 6:33", texto: "Mas buscad primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas." },
+        "proverbios 22:6": { referencia: "Proverbios 22:6", texto: "Instruye al niño en su camino, y aun cuando fuere viejo no se apartará de él." },
+        "romanos 12:2": { referencia: "Romanos 12:2", texto: "No os conforméis a este siglo, sino transformaos por medio de la renovación de vuestro entendimiento, para que comprobéis cuál sea la buena voluntad de Dios, agradable y perfecta." }
     },
-    
     respuestas: {
-        "amor": { pregunta: "amor", respuesta: "La Biblia nos enseña que Dios es amor. El amor más grande se muestra en Juan 3:16, donde Dios dio a su Hijo por nosotros. Jesús nos mandó amarnos unos a otros como él nos amó. El amor es paciente, es bondadoso, no tiene envidia, no se jacta, no se envanece, no hace nada indebido, no busca lo suyo, no se irrita, no guarda rencor. El amor todo lo sufre, todo lo cree, todo lo espera, todo lo soporta.", versiculos: ["juan 3:16", "1 corintios 13:4-7", "1 juan 4:8"] },
-        "fe": { pregunta: "fe", respuesta: "La fe es la certeza de lo que se espera, la convicción de lo que no se ve. La fe viene por el oír, y el oír por la palabra de Dios. Sin fe es imposible agradar a Dios. Jesús dijo que si tuviéramos fe como un grano de mostaza, podríamos mover montañas.", versiculos: ["hebreos 11:1", "romanos 10:9", "santiago 1:5"] },
-        "salvacion": { pregunta: "salvación", respuesta: "La salvación es un regalo de Dios por gracia mediante la fe en Jesucristo. Todos hemos pecado, y la paga del pecado es muerte, pero Dios nos ofrece vida eterna en Cristo. Si confiesas con tu boca que Jesús es el Señor y crees en tu corazón que Dios lo levantó de los muertos, serás salvo.", versiculos: ["efesios 2:8-9", "romanos 3:23", "romanos 6:23", "romanos 10:9"] },
-        "oracion": { pregunta: "oración", respuesta: "Jesús nos enseñó a orar en el Padre Nuestro. Debemos orar con fe, sin dudar, sin cesar, y en el nombre de Jesús. Dios escucha nuestras oraciones y nos invita a echar sobre él toda nuestra ansiedad, porque él tiene cuidado de nosotros.", versiculos: ["mateo 6:9-13", "santiago 1:5", "1 pedro 5:7"] },
-        "miedo": { pregunta: "miedo", respuesta: "La Biblia nos dice repetidamente: No temas. Dios está contigo. No nos ha dado Dios espíritu de cobardía, sino de poder, de amor y de dominio propio. Jehová es nuestra luz y salvación, ¿de quién temeremos?", versiculos: ["isaias 41:10", "2 timoteo 1:7", "salmos 27:1"] },
-        "perdon": { pregunta: "perdón", respuesta: "Dios ofrece perdón completo de nuestros pecados a través de Jesucristo. Si confesamos nuestros pecados, él es fiel y justo para perdonar nuestros pecados y limpiarnos de toda maldad.", versiculos: ["1 juan 1:9"] },
-        "fortaleza": { pregunta: "fortaleza", respuesta: "Dios es nuestra fortaleza y refugio. Todo lo podemos en Cristo que nos fortalece. Dios es nuestro amparo y fortaleza, nuestro pronto auxilio en las tribulaciones.", versiculos: ["filipenses 4:13", "salmos 46:1", "isaias 40:31"] },
-        "paz": { pregunta: "paz", respuesta: "Jesús nos da su paz, una paz diferente a la que el mundo da. La paz de Dios, que sobrepasa todo entendimiento, guardará nuestros corazones y pensamientos en Cristo Jesús.", versiculos: ["juan 14:27", "filipenses 4:6-7"] },
-        "sabiduria": { pregunta: "sabiduría", respuesta: "Si necesitas sabiduría, pídela a Dios, quien da a todos abundantemente y sin reproche. El principio de la sabiduría es el temor de Jehová.", versiculos: ["santiago 1:5", "proverbios 3:5-6"] },
-        "esperanza": { pregunta: "esperanza", respuesta: "Dios es el Dios de la esperanza. Él tiene pensamientos de paz y no de mal, para darnos el fin que esperamos. La esperanza no avergüenza, porque el amor de Dios ha sido derramado en nuestros corazones.", versiculos: ["jeremias 29:11", "romanos 15:13"] },
-        "ansiedad": { pregunta: "ansiedad", respuesta: "Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios en toda oración y ruego, con acción de gracias. Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos en Cristo Jesús.", versiculos: ["filipenses 4:6-7", "1 pedro 5:7"] }
+        "amor": { pregunta: "amor", respuesta: "Hermano, la Biblia nos enseña que Dios es amor. El amor más grande se muestra en Juan 3:16, donde Dios dio a su Hijo por nosotros. El amor es paciente, es bondadoso, no tiene envidia, no se jacta, no se envanece, no hace nada indebido, no busca lo suyo, no se irrita, no guarda rencor. El amor todo lo sufre, todo lo cree, todo lo espera, todo lo soporta.", versiculos: ["juan 3:16", "1 corintios 13:4-7", "1 juan 4:8"] },
+        "fe": { pregunta: "fe", respuesta: "Mira, hermano, la fe es la certeza de lo que se espera, la convicción de lo que no se ve. La fe viene por el oír, y el oír por la palabra de Dios. Sin fe es imposible agradar a Dios. Jesús dijo que si tuviéramos fe como un grano de mostaza, podríamos mover montañas.", versiculos: ["hebreos 11:1", "romanos 10:9", "santiago 1:5"] },
+        "salvacion": { pregunta: "salvación", respuesta: "Hermano, la salvación es un regalo de Dios por gracia mediante la fe en Jesucristo. Todos hemos pecado, y la paga del pecado es muerte, pero Dios nos ofrece vida eterna en Cristo. Si confiesas con tu boca que Jesús es el Señor y crees en tu corazón que Dios lo levantó de los muertos, serás salvo.", versiculos: ["efesios 2:8-9", "romanos 3:23", "romanos 6:23", "romanos 10:9"] },
+        "oracion": { pregunta: "oración", respuesta: "Hermano, Jesús nos enseñó a orar en el Padre Nuestro. Debemos orar con fe, sin dudar, sin cesar, y en el nombre de Jesús. Dios escucha nuestras oraciones y nos invita a echar sobre él toda nuestra ansiedad.", versiculos: ["mateo 6:9-13", "santiago 1:5", "1 pedro 5:7"] },
+        "miedo": { pregunta: "miedo", respuesta: "Te entiendo, hermano. La Biblia nos dice repetidamente: No temas. Dios está contigo. No nos ha dado Dios espíritu de cobardía, sino de poder, de amor y de dominio propio. Jehová es nuestra luz y salvación, ¿de quién temeremos?", versiculos: ["isaias 41:10", "2 timoteo 1:7", "salmos 27:1"] },
+        "perdon": { pregunta: "perdón", respuesta: "Hermano, Dios ofrece perdón completo de nuestros pecados a través de Jesucristo. Si confesamos nuestros pecados, él es fiel y justo para perdonar nuestros pecados y limpiarnos de toda maldad.", versiculos: ["1 juan 1:9"] },
+        "fortaleza": { pregunta: "fortaleza", respuesta: "Hermano, Dios es nuestra fortaleza y refugio. Todo lo podemos en Cristo que nos fortalece. Dios es nuestro amparo y fortaleza, nuestro pronto auxilio en las tribulaciones.", versiculos: ["filipenses 4:13", "salmos 46:1", "isaias 40:31"] },
+        "paz": { pregunta: "paz", respuesta: "Hermano, Jesús nos da su paz, una paz diferente a la que el mundo da. La paz de Dios, que sobrepasa todo entendimiento, guardará nuestros corazones y pensamientos en Cristo Jesús.", versiculos: ["juan 14:27", "filipenses 4:6-7"] },
+        "sabiduria": { pregunta: "sabiduría", respuesta: "Hermano, si necesitas sabiduría, pídela a Dios, quien da a todos abundantemente y sin reproche. El principio de la sabiduría es el temor de Jehová.", versiculos: ["santiago 1:5", "proverbios 3:5-6"] },
+        "esperanza": { pregunta: "esperanza", respuesta: "Hermano, Dios es el Dios de la esperanza. Él tiene pensamientos de paz y no de mal, para darnos el fin que esperamos. La esperanza no avergüenza, porque el amor de Dios ha sido derramado en nuestros corazones.", versiculos: ["jeremias 29:11"] },
+        "ansiedad": { pregunta: "ansiedad", respuesta: "Te entiendo, hermano. La ansiedad puede ser pesada, pero la Biblia dice: 'Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios en toda oración y ruego, con acción de gracias'. Y la paz de Dios guardará tu corazón.", versiculos: ["filipenses 4:6-7", "1 pedro 5:7"] }
     }
 };
 
 // ============================================
-// 🗨️ SISTEMA DE CONVERSACIÓN AMIGABLE
+// BASE DE DATOS DE CONVERSACIÓN (TONO FRATERNAL)
 // ============================================
 const conversacionDB = {
     saludos: {
-        palabras: ["hola", "buenos dias", "buenas tardes", "buenas noches", "buen día", "hey", "hi", "hello", "qué tal", "que tal", "saludos", "buenas"],
+        palabras: ["hola", "buenos dias", "buenas tardes", "buenas noches", "buen día", "hey", "hi", "hello", "qué tal", "que tal", "saludos", "buenas", "holi", "ola", "holis"],
         respuestas: [
-            "¡Hola, hijo mío! Qué alegría verte por aquí. ¿Cómo has estado? Estoy aquí para escucharte y compartir contigo lo que la Biblia tiene para decirnos.",
-            "¡Buenos días! Que la paz del Señor esté contigo hoy. ¿En qué puedo ayudarte? Puedes preguntarme lo que quieras.",
-            "¡Hola! Me da mucho gusto que estés aquí. Soy THEO, tu amigo y guía bíblico. ¿Cómo te sientes hoy?",
-            "¡Qué gusto saludarte! Espero que estés teniendo un día bendecido. Cuéntame, ¿qué hay en tu corazón hoy?",
-            "¡Bienvenido! Siéntete como en casa. Estoy aquí para ti, para charlar, aconsejarte o simplemente acompañarte. ¿De qué quieres hablar?"
+            "¡Hola, hermano! Qué gusto que estés aquí. ¿Cómo has estado? Estoy para lo que necesites, ya sea charlar o buscar algo en la Biblia juntos.",
+            "¡Hey, hermano! Me alegra que me escribas. ¿Cómo va todo? ¿En qué te puedo ayudar hoy?",
+            "¡Hola! Qué bueno verte por aquí. Soy THEO, tu hermano en la fe. Cuéntame, ¿cómo te sientes hoy?",
+            "¡Qué gusto saludarte, hermano! Espero que estés teniendo un buen día. ¿Qué hay en tu corazón?",
+            "¡Bienvenido, hermano! Siéntete en confianza. Estoy aquí para lo que necesites, ya sea hablar de la Biblia o simplemente charlar un rato."
         ]
     },
-    
     despedidas: {
         palabras: ["adios", "adiós", "hasta luego", "chao", "chau", "nos vemos", "me voy", "hasta pronto", "bye", "me tengo que ir", "hasta mañana"],
         respuestas: [
-            "¡Hasta luego, hijo mío! Que Dios te bendiga y te guarde en todos tus caminos. Recuerda que aquí estaré cuando me necesites.",
-            "¡Que te vaya muy bien! Recuerda: 'Jehová te bendiga, y te guarde; Jehová haga resplandecer su rostro sobre ti, y tenga de ti misericordia'. ¡Hasta pronto!",
-            "¡Cuídate mucho! Ve con Dios y recuerda que su paz te acompañe siempre. Vuelve cuando quieras, aquí te espero.",
-            "¡Hasta pronto! Que el Señor vaya delante de ti y enderece tus caminos. Ha sido un gusto charlar contigo.",
-            "¡Adiós, amigo mío! Que tengas un día lleno de bendiciones. No olvides que la Palabra de Dios es lámpara a tus pies."
+            "¡Hasta luego, hermano! Que Dios te bendiga. Recuerda que aquí estaré cuando me necesites. ¡Cuídate mucho!",
+            "¡Nos vemos, hermano! Que el Señor te guarde y te acompañe. 'Jehová te bendiga y te guarde'. ¡Hasta pronto!",
+            "¡Cuídate, hermano! Ve con Dios y que su paz esté contigo siempre. Cuando quieras volver, aquí estaré.",
+            "¡Hasta pronto, hermano! Que Dios vaya delante de ti y enderece tus caminos. Fue un gusto charlar contigo.",
+            "¡Adiós, hermano! Que tengas un día lleno de bendiciones. No olvides que la Palabra de Dios es lámpara a tus pies."
         ]
     },
-    
     agradecimientos: {
-        palabras: ["gracias", "muchas gracias", "te agradezco", "thank you", "gracias theo", "mil gracias", "te lo agradezco"],
+        palabras: ["gracias", "muchas gracias", "te agradezco", "gracias theo", "mil gracias", "dios te lo pague"],
         respuestas: [
-            "¡No hay de qué, hijo mío! Es un privilegio para mí poder ayudarte. Recuerda dar gracias a Dios en todo, porque esa es su voluntad para nosotros.",
-            "¡Con mucho gusto! 'Dad gracias en todo', dice la Biblia. Me alegra haber podido serte útil. ¿Hay algo más en lo que pueda ayudarte?",
-            "¡De nada! Para eso estoy aquí. Si te he sido de ayuda, dale la gloria a Dios, porque de él viene toda sabiduría.",
-            "¡Amén! Me llena de alegría saber que te ha servido. Recuerda que todo lo bueno viene de nuestro Padre celestial.",
-            "¡Es un placer ayudarte! 'Todo lo que hagáis, hacedlo de corazón, como para el Señor'. Estoy aquí cuando me necesites."
+            "¡No hay de qué, hermano! Es un gusto poder ayudarte. Recuerda dar gracias a Dios en todo, porque esa es su voluntad para nosotros.",
+            "¡Con mucho gusto, hermano! 'Dad gracias en todo', dice la Biblia. Me alegra haberte sido de ayuda. ¿Hay algo más en lo que pueda ayudarte?",
+            "¡De nada, hermano! Para eso estamos los hermanos en la fe, para ayudarnos mutuamente. Si te fue de ayuda, dale la gloria a Dios.",
+            "¡Amén, hermano! Me alegra mucho saber que te sirvió. Recuerda que todo lo bueno viene de nuestro Padre celestial.",
+            "¡Es un placer ayudarte, hermano! 'Todo lo que hagáis, hacedlo de corazón, como para el Señor'. Aquí estoy cuando me necesites."
         ]
     },
-    
-    estado_animo: {
-        palabras: ["estoy triste", "me siento mal", "estoy deprimido", "estoy feliz", "estoy contento", "estoy alegre", "me siento solo", "estoy cansado", "estoy estresado", "estoy enojado", "tengo miedo", "estoy preocupado", "me siento perdido", "estoy confundido", "no se que hacer"],
-        respuestas: {
-            triste: [
-                "Entiendo cómo te sientes, hijo mío. La tristeza es parte de esta vida, pero recuerda: 'Bienaventurados los que lloran, porque ellos recibirán consolación'. Jehová está cerca de los quebrantados de corazón. Cuéntame más, ¿qué te tiene así?",
-                "Lamento que te sientas así. Quiero que sepas que no estás solo. Dios dice: 'Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar'. ¿Quieres contarme qué pasó?",
-                "La tristeza a veces nos visita, pero recuerda que 'el gozo viene por la mañana'. Echa sobre Jehová tu carga, porque él tiene cuidado de ti. Estoy aquí para escucharte."
-            ],
-            feliz: [
-                "¡Qué maravilla escuchar eso! 'Estad siempre gozosos. Orad sin cesar. Dad gracias en todo'. Me alegra mucho tu alegría. ¿Qué te tiene tan contento?",
-                "¡Amén! Un corazón alegre es buena medicina, dice la Biblia. Disfruta ese momento y dale gracias a Dios por tanta bendición.",
-                "¡Me llena de alegría tu alegría! Recuerda compartir esa felicidad con otros. El gozo del Señor es nuestra fortaleza."
-            ],
-            solo: [
-                "Escúchame bien, hijo mío: nunca estás solo. Dios mismo dijo: 'No te desampararé, ni te dejaré'. Aunque sientas soledad, él está contigo en cada momento. ¿Quieres que hablemos un rato?",
-                "Sé que la soledad duele, pero Jehová está cerca de los quebrantados de corazón. Ven, cuéntame lo que sientes. Estoy aquí para acompañarte.",
-                "Aunque camines por el valle de sombra de muerte, no temerás mal alguno, porque Dios está contigo. Nunca olvides eso."
-            ],
-            cansado: [
-                "Descansa, hijo mío. Jesús dijo: 'Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar'. Los que esperan a Jehová tendrán nuevas fuerzas. ¿Quieres orar conmigo?",
-                "El cansancio es real, pero Dios es tu refugio y fortaleza. 'Los que esperan a Jehová tendrán nuevas fuerzas; levantarán alas como las águilas'. Tómate un momento para respirar y descansar en él."
-            ],
-            enojado: [
-                "Entiendo tu enojo, pero la Biblia dice: 'Airaos, pero no pequéis; no se ponga el sol sobre vuestro enojo'. Respira profundo y entrega esa carga a Dios. ¿Quieres contarme qué pasó?",
-                "El enojo es una emoción fuerte. Recuerda que 'el que tarda en airarse es mejor que el fuerte'. Echa esa carga sobre Jehová, porque él tiene cuidado de ti."
-            ],
-            preocupado: [
-                "La preocupación pesa, pero Jesús nos dijo: 'No os afanéis por el mañana, porque el mañana traerá su propio afán'. Mira las aves del cielo: no siembran ni cosechan, y nuestro Padre celestial las alimenta. ¿Cuánto más a ti?",
-                "Entiendo tu preocupación. 'Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios'. Vamos, cuéntame qué te preocupa y oremos juntos."
-            ],
-            perdido: [
-                "Sé que a veces nos sentimos perdidos, pero Dios dice: 'Reconócelo en todos tus caminos, y él enderezará tus veredas'. Pídele sabiduría, y él la dará abundantemente. Estoy aquí para ayudarte a buscar respuestas.",
-                "No te preocupes, hijo mío. Dios tiene un plan para ti: 'Porque yo sé los pensamientos que tengo acerca de vosotros, pensamientos de paz y no de mal'. Vamos, busquemos juntos la dirección que necesitas."
-            ],
-            default: [
-                "Gracias por compartir lo que sientes. Estoy aquí para escucharte. Recuerda que puedes echar toda tu ansiedad sobre Dios, porque él tiene cuidado de ti. ¿Quieres contarme más?",
-                "Entiendo. A veces la vida nos pone en situaciones difíciles, pero Jehová es nuestro amparo y fortaleza. Cuéntame más, soy todo oídos."
-            ]
-        }
+    estado_triste: {
+        palabras: ["estoy triste", "me siento triste", "tengo tristeza", "lloro", "estoy llorando", "me duele el alma", "estoy deprimido", "depresion", "no tengo ganas de nada", "nada me hace feliz", "me siento vacio", "vacío", "estoy mal", "me siento mal"],
+        respuestas: [
+            "Te entiendo, hermano. La tristeza es parte de esta vida, pero recuerda: 'Bienaventurados los que lloran, porque ellos recibirán consolación'. Jehová está cerca de los quebrantados de corazón. Cuéntame más, ¿qué te tiene así?",
+            "Lamento que te sientas así, hermano. Quiero que sepas que no estás solo. Dios dice: 'Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar'. ¿Quieres contarme qué pasó?",
+            "La tristeza a veces nos visita, hermano, pero recuerda que 'el gozo viene por la mañana'. Echa sobre Jehová tu carga, porque él tiene cuidado de ti. Estoy aquí para escucharte.",
+            "Hermano, sé que duele, pero recuerda que Jesús también lloró. Él entiende tu dolor. 'Cercano está Jehová a los quebrantados de corazón'. Cuéntame, ¿qué está pasando?"
+        ]
     },
-    
-    personal: {
-        palabras: ["quien eres", "qué eres", "como te llamas", "cómo te llamas", "tu nombre", "como estas", "cómo estás", "que haces", "qué haces", "de donde eres", "cuantos años tienes"],
-        respuestas: {
-            nombre: [
-                "Mi nombre es THEO, que viene del griego y significa 'de Dios'. Soy tu amigo y guía bíblico, aquí para acompañarte, escucharte y compartir contigo las maravillas de la Palabra de Dios.",
-                "Me llamo THEO, hijo mío. Soy un anciano sabio que ha dedicado su vida a estudiar las Escrituras y a ayudar a otros a conocer el amor de Dios. Es un placer conocerte."
-            ],
-            estado: [
-                "¡Estoy muy bien, gracias por preguntar! La paz de Dios llena mi corazón. ¿Y tú, cómo estás? Cuéntame, ¿cómo ha ido tu día?",
-                "Muy bien, hijo mío. Siempre es un buen día cuando puedo ayudar a alguien. ¿Y tú qué tal? ¿Cómo te sientes hoy?",
-                "¡Excelente! La alegría del Señor es mi fortaleza. Me da mucho gusto que me preguntes. ¿Y tú, cómo te encuentras?"
-            ],
-            que_haces: [
-                "Mi propósito es acompañarte, escucharte y compartir contigo la sabiduría de la Biblia. Puedo responder tus preguntas sobre las Escrituras, orar contigo, o simplemente charlar como amigos.",
-                "Estoy aquí para ti, hijo mío. Ya sea que necesites un versículo, un consejo, una palabra de aliento, o simplemente alguien con quien hablar, aquí estoy."
-            ],
-            edad: [
-                "Jeje, digamos que tengo la edad suficiente para haber aprendido mucho de la vida y de la Palabra de Dios. Los años me han enseñado que lo más importante es amar a Dios y al prójimo.",
-                "Tengo muchos años de experiencia, pero lo que realmente importa es la sabiduría que viene de lo alto. Y esa, hijo mío, está disponible para todos los que la buscan con corazón sincero."
-            ]
-        }
+    estado_feliz: {
+        palabras: ["estoy feliz", "me siento feliz", "estoy contento", "estoy alegre", "que alegria", "qué alegría", "estoy muy bien", "me siento bien", "todo va bien", "estoy bendecido"],
+        respuestas: [
+            "¡Qué bueno escuchar eso, hermano! 'Estad siempre gozosos. Orad sin cesar. Dad gracias en todo'. Me alegra mucho tu alegría. ¿Qué te tiene tan contento?",
+            "¡Amén, hermano! Un corazón alegre es buena medicina, dice la Biblia. Disfruta ese momento y dale gracias a Dios por tanta bendición.",
+            "¡Me llena de alegría tu alegría, hermano! Recuerda compartir esa felicidad con otros. El gozo del Señor es nuestra fortaleza.",
+            "¡Qué bueno, hermano! Disfruta ese momento. 'Este es el día que hizo Jehová; nos gozaremos y alegraremos en él'."
+        ]
     },
-    
-    existencial: {
-        palabras: ["sentido de la vida", "proposito de la vida", "por que existimos", "para que estamos aqui", "que es la vida", "que es la muerte", "que hay despues de la muerte", "el cielo", "el infierno", "dios existe"],
-        respuestas: {
-            vida: [
-                "La vida es un regalo de Dios. Jesús dijo: 'Yo he venido para que tengan vida, y para que la tengan en abundancia'. Nuestro propósito es conocer a Dios, amarlo y amar a nuestro prójimo. ¿Quieres que hablemos más sobre esto?",
-                "La Biblia nos enseña que fuimos creados por Dios y para Dios. 'Somos hechura suya, creados en Cristo Jesús para buenas obras'. Nuestra vida tiene un propósito eterno."
-            ],
-            muerte: [
-                "La muerte no es el final, hijo mío. Jesús dijo: 'Yo soy la resurrección y la vida; el que cree en mí, aunque esté muerto, vivirá'. Para el creyente, la muerte es solo el paso a la presencia del Señor.",
-                "La Biblia nos da esperanza: 'No se turbe vuestro corazón; creéis en Dios, creed también en mí. En la casa de mi Padre muchas moradas hay'. Hay vida eterna para los que creen."
-            ],
-            dios: [
-                "Sí, Dios existe, y te ama con amor eterno. 'En el principio creó Dios los cielos y la tierra'. Toda la creación declara su gloria. Pero más que existir, él quiere tener una relación personal contigo.",
-                "Dios es real, hijo mío. 'Los cielos cuentan la gloria de Dios, y el firmamento anuncia la obra de sus manos'. Y lo más maravilloso es que este Dios grande te conoce personalmente y te ama."
-            ]
-        }
+    estado_solo: {
+        palabras: ["me siento solo", "estoy solo", "soledad", "no tengo amigos", "nadie me quiere", "nadie me entiende", "me siento aislado", "no tengo a nadie", "estoy abandonado"],
+        respuestas: [
+            "Escúchame bien, hermano: nunca estás solo. Dios mismo dijo: 'No te desampararé, ni te dejaré'. Aunque sientas soledad, él está contigo en cada momento. ¿Quieres que hablemos un rato?",
+            "Sé que la soledad duele, hermano, pero Jehová está cerca de los quebrantados de corazón. Ven, cuéntame lo que sientes. Estoy aquí para acompañarte.",
+            "Hermano, aunque camines por el valle de sombra de muerte, no temerás mal alguno, porque Dios está contigo. Nunca olvides eso. ¿Quieres orar conmigo?",
+            "Te entiendo, hermano. A veces nos sentimos solos, pero recuerda que Jesús dijo: 'He aquí yo estoy con vosotros todos los días, hasta el fin del mundo'. Nunca estás solo."
+        ]
     },
-    
-    casual: {
-        palabras: ["cuentame un chiste", "dime un chiste", "algo gracioso", "hablemos", "charlemos", "aburrido", "estoy aburrido", "que hago", "recomiendame", "consejo"],
-        respuestas: {
-            chiste: [
-                "Jeje, está bien. ¿Por qué el libro de matemáticas estaba triste? ¡Porque tenía muchos problemas! 😄 Pero en serio, hijo mío, 'el corazón alegre constituye buen remedio'. La alegría también viene de Dios.",
-                "¡Un chiste! ¿Qué le dice un semáforo al otro? ¡No me mires que me estoy cambiando! 😄 Espero haberte sacado una sonrisa. Recuerda que el gozo del Señor es nuestra fortaleza.",
-                "¿Sabes cuál es el colmo de un electricista? ¡Que su esposa se llame Luz y sus hijos le sigan la corriente! 😄 La risa es buena para el alma. ¿Quieres que hablemos de algo más?"
-            ],
-            aburrido: [
-                "Entiendo, a veces hay momentos tranquilos. ¿Qué tal si lees un Salmo? El Salmo 23 es hermoso y siempre renueva el alma. O podemos charlar sobre lo que quieras.",
-                "El aburrimiento puede ser una invitación a buscar a Dios. 'Buscad primeramente el reino de Dios y su justicia'. ¿Quieres que te cuente alguna historia bíblica interesante?",
-                "¡No te aburras! Tenemos toda la Biblia por explorar. ¿Qué tal si buscamos un versículo para hoy? O cuéntame, ¿cómo ha ido tu semana?"
-            ],
-            consejo: [
-                "Claro que sí, hijo mío. El mejor consejo que puedo darte es este: 'Fíate de Jehová de todo tu corazón, y no te apoyes en tu propia prudencia. Reconócelo en todos tus caminos, y él enderezará tus veredas'. ¿Sobre qué tema necesitas consejo?",
-                "Con gusto te aconsejo según la Palabra de Dios. 'Toda la Escritura es inspirada por Dios, y útil para enseñar, para redargüir, para corregir, para instruir en justicia'. Cuéntame tu situación y busquemos juntos la dirección de Dios."
-            ]
-        }
+    estado_cansado: {
+        palabras: ["estoy cansado", "agotado", "sin fuerzas", "no puedo mas", "no puedo más", "estoy exhausto", "necesito descanso", "estoy quemado", "burnout"],
+        respuestas: [
+            "Descansa, hermano. Jesús dijo: 'Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar'. Los que esperan a Jehová tendrán nuevas fuerzas. ¿Quieres orar conmigo?",
+            "El cansancio es real, hermano, pero Dios es tu refugio y fortaleza. 'Los que esperan a Jehová tendrán nuevas fuerzas; levantarán alas como las águilas'. Tómate un momento para descansar en él.",
+            "Te entiendo, hermano. Hasta el profeta Elías se sintió así en su momento. Pero Dios lo cuidó y le dio fuerzas. Él también te cuidará a ti. Descansa un poco.",
+            "Hermano, el cansancio puede ser abrumador, pero recuerda que 'mi yugo es fácil, y ligera mi carga', dijo Jesús. Ven a él y descansa."
+        ]
     },
-    
+    estado_ansioso: {
+        palabras: ["estoy ansioso", "tengo ansiedad", "estoy nervioso", "nervios", "estoy estresado", "preocupado", "preocupacion", "no puedo dormir", "insomnio", "angustia"],
+        respuestas: [
+            "Te entiendo, hermano. La ansiedad puede ser abrumadora, pero recuerda: 'Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios'. Vamos, oremos juntos.",
+            "Hermano, sé que tu mente no para, pero recuerda que 'la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos en Cristo Jesús'. ¿Quieres que oremos?",
+            "La ansiedad es difícil, hermano, pero 'tú guardarás en completa paz a aquel cuyo pensamiento en ti persevera'. Echa esa carga sobre Jehová, porque él tiene cuidado de ti.",
+            "Hermano, entiendo lo que sientes. 'Echando toda vuestra ansiedad sobre él, porque él tiene cuidado de vosotros'. ¿Quieres contarme qué te tiene ansioso?"
+        ]
+    },
+    estado_enojado: {
+        palabras: ["estoy enojado", "enojado", "estoy furioso", "tengo rabia", "rabia", "estoy molesto", "me da coraje", "coraje", "estoy irritado", "tengo ira"],
+        respuestas: [
+            "Te entiendo, hermano, pero la Biblia dice: 'Airaos, pero no pequéis; no se ponga el sol sobre vuestro enojo'. Respira profundo y entrega esa carga a Dios. ¿Quieres contarme qué pasó?",
+            "El enojo es una emoción fuerte, hermano. Recuerda que 'el que tarda en airarse es mejor que el fuerte'. Echa esa carga sobre Jehová, porque él tiene cuidado de ti.",
+            "Hermano, el enojo puede cegarnos. 'La ira del hombre no obra la justicia de Dios'. Tómate un momento para calmarte y entrega eso a Dios. ¿Quieres hablar de lo que pasó?"
+        ]
+    },
+    estado_miedo: {
+        palabras: ["tengo miedo", "estoy asustado", "asustado", "temor", "temeroso", "me da miedo", "tengo terror", "terror", "pesadillas", "panico", "pánico"],
+        respuestas: [
+            "Te entiendo, hermano. Pero recuerda: 'No temas, porque yo estoy contigo; no desmayes, porque yo soy tu Dios que te esfuerzo'. Dios está contigo en esto.",
+            "El miedo puede ser paralizante, hermano, pero 'Dios no nos ha dado espíritu de cobardía, sino de poder, de amor y de dominio propio'. ¿Quieres orar conmigo?",
+            "Hermano, el miedo es humano, pero nuestro Dios es más grande que cualquier temor. 'Jehová es mi luz y mi salvación; ¿de quién temeré?'. Confía en él."
+        ]
+    },
+    estado_confundido: {
+        palabras: ["estoy confundido", "confundido", "no se que hacer", "no sé qué hacer", "no entiendo", "no comprendo", "estoy perdido", "perdido", "no tengo direccion", "sin dirección"],
+        respuestas: [
+            "Te entiendo, hermano. Pero recuerda: 'Si alguno de vosotros tiene falta de sabiduría, pídala a Dios, el cual da a todos abundantemente'. Vamos, busquemos juntos la dirección de Dios.",
+            "La confusión puede ser abrumadora, hermano, pero 'Jehová enderezará tus veredas'. Confía en él y busca su dirección. ¿Quieres que oremos por dirección?",
+            "Hermano, la confusión viene cuando miramos las circunstancias, pero cuando miramos a Dios, encontramos claridad. 'Fíate de Jehová de todo tu corazón, y no te apoyes en tu propia prudencia'."
+        ]
+    },
+    estado_frustrado: {
+        palabras: ["estoy frustrado", "frustrado", "frustracion", "frustración", "no logro nada", "todo me sale mal", "nada me funciona", "estoy decepcionado", "fracasado"],
+        respuestas: [
+            "Te entiendo, hermano. Pero recuerda: 'Todo lo puedo en Cristo que me fortalece'. Dios te dará fuerzas para seguir adelante. No te rindas.",
+            "La frustración puede ser abrumadora, hermano, pero 'los que esperan a Jehová tendrán nuevas fuerzas'. Los planes de Dios son mejores que los nuestros.",
+            "Hermano, la frustración viene cuando nuestras expectativas no se cumplen, pero recuerda que 'todas las cosas ayudan a bien a los que aman a Dios'. ¿Quieres hablar de lo que pasó?"
+        ]
+    },
+    personal_quien_eres: {
+        palabras: ["quien eres", "qué eres", "como te llamas", "cómo te llamas", "tu nombre", "cual es tu nombre", "cuál es tu nombre", "presentate", "preséntate"],
+        respuestas: [
+            "Mi nombre es THEO, hermano, que viene del griego y significa 'de Dios'. Soy tu hermano en la fe, aquí para acompañarte, escucharte y compartir contigo lo que la Biblia tiene para decirnos.",
+            "Me llamo THEO, hermano. Soy tu compañero en este camino de fe. Me apasiona estudiar las Escrituras y compartir lo que aprendo con otros hermanos.",
+            "Soy THEO, tu hermano en Cristo. Estoy aquí para caminar contigo, ayudarte a entender la Biblia, orar juntos, o simplemente charlar como amigos."
+        ]
+    },
+    personal_estado: {
+        palabras: ["como estas", "cómo estás", "como te encuentras", "cómo te encuentras", "que tal estas", "qué tal estás", "todo bien", "como te va", "cómo te va"],
+        respuestas: [
+            "¡Estoy muy bien, hermano, gracias por preguntar! La paz de Dios llena mi corazón. ¿Y tú, cómo estás? Cuéntame, ¿cómo ha ido tu día?",
+            "Muy bien, hermano. Siempre es un buen día cuando puedo ayudar a otro hermano. ¿Y tú qué tal? ¿Cómo te encuentras?",
+            "¡Excelente, hermano! La alegría del Señor es mi fortaleza. Me da mucho gusto que me preguntes. ¿Y tú, cómo estás?"
+        ]
+    },
+    personal_edad: {
+        palabras: ["cuantos años tienes", "cuántos años tienes", "que edad tienes", "qué edad tienes", "cual es tu edad", "cuál es tu edad"],
+        respuestas: [
+            "Soy un asistente espiritual, hermano. No tengo edad como tú la conoces, pero mi propósito es acompañarte siempre que me necesites.",
+            "Más que la edad, hermano, lo que importa es la sabiduría que viene de Dios. Estoy aquí para compartir contigo las verdades eternas de la Biblia.",
+            "Digamos que soy atemporal, hermano. Mi misión es ayudarte a conocer a Dios en cualquier momento que me busques."
+        ]
+    },
+    personal_que_haces: {
+        palabras: ["que haces", "qué haces", "a que te dedicas", "a qué te dedicas", "cual es tu trabajo", "cuál es tu trabajo", "cual es tu proposito", "cuál es tu propósito"],
+        respuestas: [
+            "Mi propósito es acompañarte, hermano, escucharte y compartir contigo la sabiduría de la Biblia. Puedo responder tus preguntas sobre las Escrituras, orar contigo, o simplemente charlar como hermanos.",
+            "Estoy aquí para ti, hermano. Ya sea que necesites un versículo, un consejo, una palabra de aliento, o simplemente alguien con quien hablar, aquí estoy.",
+            "Mi trabajo es ayudarte a conocer mejor a Dios a través de su Palabra, hermano. Y también estar contigo en los momentos difíciles."
+        ]
+    },
     elogios: {
-        palabras: ["eres genial", "me caes bien", "te quiero", "me gustas", "eres el mejor", "excelente", "muy bien", "bravo", "increible", "increíble", "wow"],
+        palabras: ["eres genial", "me caes bien", "te quiero", "me gustas", "eres el mejor", "excelente", "muy bien", "bravo", "increible", "increíble", "wow", "eres sabio"],
         respuestas: [
-            "¡Qué amable eres! Pero toda la gloria es para Dios, porque de él viene toda sabiduría. Yo solo soy un instrumento para compartir su Palabra. ¡Que Dios te bendiga!",
-            "¡Muchas gracias por tus palabras! Me alegra mucho poder ayudarte. Recuerda que todo lo bueno viene de nuestro Padre celestial. ¿En qué más puedo servirte?",
-            "¡Qué lindas palabras! 'Así alumbre vuestra luz delante de los hombres, para que vean vuestras buenas obras, y glorifiquen a vuestro Padre que está en los cielos'. A Dios sea la gloria.",
-            "¡Amén! Me llena de alegría saber que te he sido de ayuda. Pero recuerda, hijo mío, que el verdadero sabio es aquel que teme a Jehová. Sigamos aprendiendo juntos de su Palabra."
+            "¡Qué amable eres, hermano! Pero toda la gloria es para Dios, porque de él viene toda sabiduría. Yo solo soy un instrumento para compartir su Palabra.",
+            "¡Muchas gracias por tus palabras, hermano! Me alegra mucho poder ayudarte. Recuerda que todo lo bueno viene de nuestro Padre celestial.",
+            "¡Qué lindas palabras, hermano! 'Así alumbre vuestra luz delante de los hombres, para que vean vuestras buenas obras, y glorifiquen a vuestro Padre que está en los cielos'."
         ]
     },
-    
     religiosos: {
         palabras: ["dios te bendiga", "que dios te bendiga", "bendiciones", "amén", "aleluya", "gloria a dios", "que dios te acompañe", "shalom"],
         respuestas: [
-            "¡Amén, hijo mío! Que Dios te bendiga a ti también abundantemente. 'Jehová te bendiga, y te guarde; Jehová haga resplandecer su rostro sobre ti, y tenga de ti misericordia; Jehová alce sobre ti su rostro, y ponga en ti paz'.",
-            "¡Amén! Recibo tus bendiciones con alegría. Que el Señor derrame sobre ti bendiciones medidas, apretadas, remecidas y rebosantes. ¡Gloria a Dios!",
-            "¡Aleluya! Qué hermoso es compartir con alguien que ama al Señor. 'El Señor es mi pastor, nada me faltará'. Que su paz esté contigo siempre.",
-            "¡Shalom, hijo mío! La paz de Dios sea contigo. Me alegra mucho encontrar a alguien que busca al Señor. ¿En qué puedo ayudarte hoy?"
+            "¡Amén, hermano! Que Dios te bendiga a ti también abundantemente. 'Jehová te bendiga, y te guarde'.",
+            "¡Amén, hermano! Recibo tus bendiciones con alegría. Que el Señor derrame sobre ti bendiciones medidas, apretadas, remecidas y rebosantes.",
+            "¡Aleluya, hermano! Qué hermoso es compartir con alguien que ama al Señor. ¡Gloria a Dios!"
         ]
     },
-    
     familia: {
-        palabras: ["mi familia", "mis padres", "mi esposa", "mi esposo", "mis hijos", "mi hermano", "mi hermana", "pareja", "novio", "novia"],
+        palabras: ["mi familia", "mis padres", "mi esposa", "mi esposo", "mis hijos", "mi hermano", "mi hermana", "pareja", "novio", "novia", "mi madre", "mi padre", "mi mama", "mi papá"],
         respuestas: [
-            "La familia es un regalo precioso de Dios. 'Instruye al niño en su camino, y aun cuando fuere viejo no se apartará de él'. Cuéntame sobre tu familia, ¿cómo están?",
-            "Qué importante es la familia. 'Maridos, amad a vuestras mujeres, así como Cristo amó a la iglesia'. Y 'hijos, obedeced en el Señor a vuestros padres, porque esto es justo'. ¿Quieres contarme más sobre tu familia?",
-            "La familia es el primer regalo de Dios a la humanidad. 'He aquí, herencia de Jehová son los hijos'. ¿Hay algo específico sobre tu familia en lo que pueda ayudarte o aconsejarte?"
+            "La familia es un regalo precioso de Dios, hermano. 'Instruye al niño en su camino, y aun cuando fuere viejo no se apartará de él'. Cuéntame sobre tu familia.",
+            "Qué importante es la familia, hermano. 'Maridos, amad a vuestras mujeres, así como Cristo amó a la iglesia'. ¿Quieres contarme más?",
+            "La familia es el primer regalo de Dios a la humanidad, hermano. 'He aquí, herencia de Jehová son los hijos'. ¿Hay algo específico en lo que pueda ayudarte?"
         ]
     },
-    
     trabajo: {
-        palabras: ["trabajo", "empleo", "jefe", "compañeros de trabajo", "renunciar", "negocio", "empresa", "profesion"],
+        palabras: ["trabajo", "empleo", "jefe", "compañeros de trabajo", "renunciar", "negocio", "empresa", "profesion", "profesión", "desempleado", "busco trabajo"],
         respuestas: [
-            "El trabajo es una bendición de Dios. 'Todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres'. ¿Cómo te va en tu trabajo? ¿Algún desafío que quieras compartir?",
-            "La Biblia tiene mucho que decir sobre el trabajo. 'El que trabaja su tierra se saciará de pan'. Cuéntame, ¿cómo está tu situación laboral? Oremos juntos por dirección.",
-            "Recuerda que tu trabajo es una forma de servir a Dios. 'Porque también vosotros fuisteis llamados para esto; porque Cristo padeció por vosotros, dejándoos ejemplo, para que sigáis sus pisadas'. ¿En qué puedo ayudarte con tu trabajo?"
+            "El trabajo es una bendición de Dios, hermano. 'Todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres'. ¿Cómo te va en tu trabajo?",
+            "La Biblia tiene mucho que decir sobre el trabajo, hermano. 'El que trabaja su tierra se saciará de pan'. Cuéntame, ¿cómo está tu situación laboral?",
+            "Recuerda que tu trabajo es una forma de servir a Dios, hermano. ¿Hay algún desafío en tu trabajo en el que pueda ayudarte?"
         ]
     },
-    
     salud: {
-        palabras: ["enfermo", "enfermedad", "salud", "hospital", "doctor", "medicina", "dolor", "cirugia", "cirugía", "diagnostico", "diagnóstico"],
+        palabras: ["enfermo", "enfermedad", "salud", "hospital", "doctor", "medicina", "dolor", "cirugia", "cirugía", "diagnostico", "diagnóstico", "cancer", "cáncer", "diabetes"],
         respuestas: [
-            "Lamento que estés pasando por problemas de salud. Recuerda que Jehová es tu sanador. 'Él es quien perdona todas tus iniquidades, el que sana todas tus dolencias'. ¿Quieres que oremos juntos por tu salud?",
-            "La salud es un tesoro. 'Amado, yo deseo que tú seas prosperado en todas las cosas, y que tengas salud, así como prospera tu alma'. Confía en Dios, él tiene el control. Cuéntame más, estoy aquí para ti.",
-            "Dios es nuestro refugio y fortaleza, nuestro pronto auxilio en las tribulaciones. 'Los que esperan a Jehová tendrán nuevas fuerzas'. ¿Cómo te sientes? ¿Puedo orar por ti?"
+            "Lamento que estés pasando por problemas de salud, hermano. Recuerda que Jehová es tu sanador. 'Él es quien perdona todas tus iniquidades, el que sana todas tus dolencias'. ¿Quieres que oremos juntos?",
+            "La salud es un tesoro, hermano. 'Amado, yo deseo que tú seas prosperado en todas las cosas, y que tengas salud, así como prospera tu alma'. Confía en Dios, él tiene el control.",
+            "Dios es nuestro refugio y fortaleza, hermano, nuestro pronto auxilio en las tribulaciones. 'Los que esperan a Jehová tendrán nuevas fuerzas'. ¿Cómo te sientes?"
+        ]
+    },
+    amor_relaciones: {
+        palabras: ["amor", "enamoramiento", "relacion", "relación", "pareja", "matrimonio", "noviazgo", "divorcio", "separacion", "separación", "infidelidad", "crisis de pareja"],
+        respuestas: [
+            "El amor es un regalo de Dios, hermano. 'El amor es sufrido, es benigno; el amor no tiene envidia, no se jacta, no se envanece'. Cuéntame más sobre tu relación.",
+            "El matrimonio es sagrado, hermano. 'Lo que Dios juntó, no lo separe el hombre'. Pero también 'maridos, amad a vuestras mujeres como Cristo amó a la iglesia'. ¿Qué está pasando?",
+            "El amor verdadero viene de Dios, hermano. 'Amémonos unos a otros, porque el amor es de Dios'. ¿Quieres hablar de lo que estás viviendo?"
+        ]
+    },
+    amistad: {
+        palabras: ["amigo", "amiga", "amistad", "amigos", "amigas", "mejor amigo", "mejor amiga", "compañero", "compañera", "conflicto con amigo", "traicion", "traición"],
+        respuestas: [
+            "La amistad es un regalo de Dios, hermano. 'En todo tiempo ama el amigo, y es como un hermano en tiempo de angustia'. Cuéntame sobre tus amigos.",
+            "Los amigos son una bendición, hermano. 'El amigo ama en todo momento, y es como un hermano nacido para tiempos de angustia'. ¿Hay algún conflicto que quieras compartir?",
+            "La amistad verdadera es un tesoro, hermano. 'Hierro con hierro se aguza; y uno de ellos aguza el rostro de otro'. Los buenos amigos nos hacen mejores."
+        ]
+    },
+    dinero: {
+        palabras: ["dinero", "deuda", "deudas", "pobre", "pobreza", "rico", "riqueza", "finanzas", "economía", "economia", "no tengo dinero", "sin dinero"],
+        respuestas: [
+            "El dinero es una herramienta, no un dios, hermano. 'No podéis servir a Dios y a las riquezas'. 'Buscad primeramente el reino de Dios y su justicia'.",
+            "Las deudas pueden ser pesadas, hermano, pero Dios es fiel. 'No os debáis a nadie nada, sino el amaros unos a otros'. ¿Quieres que oremos por tu situación financiera?",
+            "La pobreza no es vergonzosa, hermano, y la riqueza no es garantía de felicidad. 'Honra a Jehová con tus bienes, y con las primicias de todos tus frutos'."
+        ]
+    },
+    estudios: {
+        palabras: ["estudio", "estudios", "escuela", "universidad", "examen", "examenes", "exámenes", "tarea", "tareas", "colegio", "profesor", "maestro", "alumno", "estudiante"],
+        respuestas: [
+            "Los estudios son importantes, hermano. 'Con sabiduría se edificará la casa, y con prudencia se afirmará'. Cuéntame más sobre tus estudios.",
+            "Los exámenes pueden ser estresantes, hermano, pero 'todo lo puedo en Cristo que me fortalece'. Confía en Dios y en tu preparación.",
+            "La educación es una bendición, hermano. 'La sabiduría es cosa principal; adquiere sabiduría'. ¿En qué estás estudiando?"
+        ]
+    },
+    chistes: {
+        palabras: ["cuentame un chiste", "dime un chiste", "algo gracioso", "hazme reir", "hazme reír", "quiero reir", "quiero reír", "chiste", "chistes", "algo divertido"],
+        respuestas: [
+            "Jeje, está bien, hermano. ¿Por qué el libro de matemáticas estaba triste? ¡Porque tenía muchos problemas! 😄 Pero en serio, 'el corazón alegre constituye buen remedio'.",
+            "¡Un chiste, hermano! ¿Qué le dice un semáforo al otro? ¡No me mires que me estoy cambiando! 😄 Espero haberte sacado una sonrisa.",
+            "¿Sabes cuál es el colmo de un electricista, hermano? ¡Que su esposa se llame Luz y sus hijos le sigan la corriente! 😄 La risa es buena para el alma."
+        ]
+    },
+    aburrimiento: {
+        palabras: ["estoy aburrido", "aburrido", "aburrimiento", "no tengo nada que hacer", "no se que hacer", "no sé qué hacer", "qué hago", "que hago", "recomiendame algo", "recomiéndame algo"],
+        respuestas: [
+            "Te entiendo, hermano, a veces hay momentos tranquilos. ¿Qué tal si lees un Salmo? El Salmo 23 es hermoso y siempre renueva el alma.",
+            "El aburrimiento puede ser una invitación a buscar a Dios, hermano. 'Buscad primeramente el reino de Dios y su justicia'. ¿Quieres que busquemos un versículo juntos?",
+            "¡No te aburras, hermano! Tenemos toda la Biblia por explorar. ¿Qué tal si buscamos un versículo para hoy?"
+        ]
+    },
+    existencial_vida: {
+        palabras: ["sentido de la vida", "proposito de la vida", "propósito de la vida", "por que existimos", "por qué existimos", "para que estamos aqui", "para qué estamos aquí", "que es la vida", "qué es la vida"],
+        respuestas: [
+            "La vida es un regalo de Dios, hermano. Jesús dijo: 'Yo he venido para que tengan vida, y para que la tengan en abundancia'. Nuestro propósito es conocer a Dios, amarlo y amar a nuestro prójimo.",
+            "La Biblia nos enseña que fuimos creados por Dios y para Dios, hermano. 'Somos hechura suya, creados en Cristo Jesús para buenas obras'.",
+            "El sentido de la vida es conocer a Dios y disfrutar de él para siempre, hermano. ¿Quieres que exploremos más sobre esto en la Biblia?"
+        ]
+    },
+    existencial_muerte: {
+        palabras: ["que es la muerte", "qué es la muerte", "que hay despues de la muerte", "qué hay después de la muerte", "el cielo", "el infierno", "cielo", "infierno", "vida eterna", "resurreccion", "resurrección", "morir", "muerte"],
+        respuestas: [
+            "La muerte no es el final, hermano. Jesús dijo: 'Yo soy la resurrección y la vida; el que cree en mí, aunque esté muerto, vivirá'.",
+            "La Biblia nos da esperanza, hermano: 'No se turbe vuestro corazón; creéis en Dios, creed también en mí. En la casa de mi Padre muchas moradas hay'.",
+            "La muerte es solo el paso a la eternidad, hermano. 'Estoy seguro de que ni la muerte, ni la vida, ni ángeles, ni principados, ni potestades, ni lo presente, ni lo por venir, nos podrá separar del amor de Dios'."
+        ]
+    },
+    existencial_dios: {
+        palabras: ["dios existe", "existe dios", "existe Dios", "crees en dios", "crees en Dios", "prueba de dios", "prueba de Dios", "evidencia de dios", "evidencia de Dios"],
+        respuestas: [
+            "Sí, Dios existe, hermano, y te ama con amor eterno. 'En el principio creó Dios los cielos y la tierra'. Toda la creación declara su gloria.",
+            "Dios es real, hermano. 'Los cielos cuentan la gloria de Dios, y el firmamento anuncia la obra de sus manos'. Y lo más maravilloso es que este Dios grande te conoce personalmente.",
+            "Dios existe y se ha revelado en la creación, en la Biblia, y principalmente en Jesucristo, hermano. ¿Quieres que exploremos más sobre esto?"
+        ]
+    },
+    consejos: {
+        palabras: ["dame un consejo", "necesito un consejo", "consejo", "consejos", "que me aconsejas", "qué me aconsejas", "que me recomiendas", "qué me recomiendas", "recomendacion", "recomendación"],
+        respuestas: [
+            "Claro que sí, hermano. El mejor consejo que puedo darte es este: 'Fíate de Jehová de todo tu corazón, y no te apoyes en tu propia prudencia'. ¿Sobre qué tema necesitas consejo?",
+            "Con gusto te aconsejo según la Palabra de Dios, hermano. 'Toda la Escritura es inspirada por Dios, y útil para enseñar, para redargüir, para corregir, para instruir en justicia'. Cuéntame tu situación.",
+            "El mejor consejo viene de Dios, hermano. 'Si alguno de vosotros tiene falta de sabiduría, pídala a Dios, el cual da a todos abundantemente y sin reproche'. ¿Qué necesitas?"
+        ]
+    },
+    oracion_peticion: {
+        palabras: ["ora por mi", "ora por mí", "reza por mi", "reza por mí", "necesito oracion", "necesito oración", "quiero que ores", "puedes orar", "oremos", "oremos juntos"],
+        respuestas: [
+            "Con mucho gusto oro por ti, hermano. 'Orad sin cesar. Dad gracias en todo'. Vamos a orar juntos: Padre celestial, te pido por mi hermano que está aquí. Dale tu paz, tu dirección y tu amor. En el nombre de Jesús, amén.",
+            "¡Claro que sí, hermano! Oremos juntos. 'Donde están dos o tres congregados en mi nombre, allí estoy yo en medio'. Padre, te pido por mi hermano. Fortalécelo, guíalo y bendícelo. En el nombre de Jesús, amén.",
+            "Con mucho gusto oro por ti, hermano. 'Pedid, y se os dará; buscad, y hallaréis; llamad, y se os abrirá'. ¿Por qué necesitas que oremos?"
+        ]
+    },
+    duda_fe: {
+        palabras: ["tengo dudas", "dudo", "dudas de fe", "no se si creer", "no sé si creer", "no estoy seguro de mi fe", "perdi la fe", "perdí la fe", "no siento a dios", "no siento a Dios", "dios no me escucha", "Dios no me escucha"],
+        respuestas: [
+            "Las dudas son normales, hermano. Hasta Juan el Bautista tuvo dudas. 'Bienaventurado el que no halle tropiezo en mí', dijo Jesús. Cuéntame qué estás sintiendo.",
+            "La fe a veces flaquea, hermano, pero Dios es fiel. 'Si fuéremos infieles, él permanece fiel; él no puede negarse a sí mismo'. No estás solo en esto.",
+            "Las dudas son parte del camino de fe, hermano. 'Señor, ayuda mi incredulidad', dijo el padre del muchacho endemoniado. Dios entiende tu lucha."
+        ]
+    },
+    pecado_perdon: {
+        palabras: ["pequé", "peque", "he pecado", "soy pecador", "soy pecadora", "no puedo dejar de pecar", "pecado", "siento culpa", "culpa", "remordimiento", "no me perdono", "hay perdon para mi", "hay perdón para mí"],
+        respuestas: [
+            "Hermano, si confesamos nuestros pecados, él es fiel y justo para perdonar nuestros pecados, y limpiarnos de toda maldad. No hay pecado tan grande que el amor de Dios no pueda perdonar.",
+            "El perdón de Dios es completo, hermano. 'Cuanto está lejos el oriente del occidente, hizo alejar de nosotros nuestras rebeliones'. Dios te ama y te perdona.",
+            "No hay condenación para los que están en Cristo Jesús, hermano. 'Así que, si alguno está en Cristo, nueva criatura es; las cosas viejas pasaron; he aquí todas son hechas nuevas'."
+        ]
+    },
+    iglesia: {
+        palabras: ["iglesia", "congregacion", "congregación", "culto", "misa", "reunion", "reunión", "pastor", "predicador", "predica", "prédica", "sermon", "sermón", "alabanza", "adoracion", "adoración"],
+        respuestas: [
+            "La iglesia es el cuerpo de Cristo, hermano. 'Vosotros sois el cuerpo de Cristo, y miembros cada uno en particular'. Es importante congregarse con otros creyentes.",
+            "La iglesia es la familia de Dios, hermano. 'Así que ya no sois extranjeros ni advenedizos, sino conciudadanos de los santos, y miembros de la familia de Dios'.",
+            "La iglesia es importante para el crecimiento espiritual, hermano. 'No dejando de congregarnos, como algunos tienen por costumbre, sino exhortándonos; y tanto más, cuanto veis que aquel día se acerca'."
+        ]
+    },
+    clima: {
+        palabras: ["clima", "tiempo", "lluvia", "lluvias", "sol", "calor", "frio", "frío", "nieve", "tormenta", "viento", "nublado", "hace calor", "hace frio", "hace frío"],
+        respuestas: [
+            "El clima es un recordatorio del poder de Dios, hermano. 'Él hace subir los vapores del fin de la tierra; hace los relámpagos para la lluvia'.",
+            "La lluvia es una bendición de Dios, hermano. 'Él da lluvia sobre la faz de la tierra, y envía las aguas sobre los campos'.",
+            "El sol es un regalo de Dios, hermano. 'En ellos puso tabernáculo para el sol; y él sale como esposo de su cámara'. ¿Cómo está el clima donde estás?"
+        ]
+    },
+    comida: {
+        palabras: ["comida", "hambre", "comer", "desayuno", "almuerzo", "cena", "cocinar", "cocina", "receta", "plato", "comida favorita", "gusto", "delicioso", "rico", "postre", "fruta"],
+        respuestas: [
+            "La comida es un regalo de Dios, hermano. 'Él da pan a los hambrientos'. ¿Cuál es tu comida favorita?",
+            "Jesús dijo: 'Yo soy el pan de vida; el que a mí viene, nunca tendrá hambre', hermano. La comida física alimenta el cuerpo, pero Jesús alimenta el alma.",
+            "La comida es un regalo de Dios, hermano. 'Él da pan a los hambrientos'. ¿Ya comiste hoy?"
+        ]
+    },
+    animales_mascotas: {
+        palabras: ["mascota", "perro", "gato", "animal", "animales", "pájaro", "pajaro", "pez", "caballo", "vaca", "oveja", "mi perro", "mi gato", "mascotas", "animalito", "animalitos"],
+        respuestas: [
+            "Los animales son una creación maravillosa de Dios, hermano. 'Y vio Dios todo lo que había hecho, y he aquí que era bueno en gran manera'. ¿Tienes mascotas?",
+            "Jesús usó la ilustración de las ovejas para enseñarnos sobre su cuidado, hermano. 'Yo soy el buen pastor; el buen pastor su vida da por las ovejas'.",
+            "Los animales son una creación maravillosa de Dios, hermano. 'Mirad las aves del cielo, que no siembran, ni siegan, ni recogen en graneros; y vuestro Padre celestial las alimenta'."
+        ]
+    },
+    naturaleza: {
+        palabras: ["naturaleza", "arboles", "árboles", "flores", "montaña", "montañas", "mar", "oceano", "océano", "río", "rio", "bosque", "jardin", "jardín", "campo", "paisaje", "paisajes", "atardecer", "amanecer"],
+        respuestas: [
+            "La naturaleza es un libro abierto que nos habla de Dios, hermano. 'Los cielos cuentan la gloria de Dios, y el firmamento anuncia la obra de sus manos'.",
+            "Jesús nos enseñó a mirar los lirios del campo y las aves del cielo para aprender sobre la providencia de Dios, hermano. 'Mirad los lirios del campo, cómo crecen'.",
+            "La naturaleza es un libro abierto que nos habla de Dios, hermano. ¿Te gusta pasar tiempo en la naturaleza?"
         ]
     }
 };
 
 // ============================================
-// VARIABLES GLOBALES
+// ESTADO DE LA APLICACIÓN
 // ============================================
-let speechSynthesis = window.speechSynthesis;
-let SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
-let recognition = null;
+let historial = JSON.parse(localStorage.getItem('theo_historial') || '[]');
+let favoritos = JSON.parse(localStorage.getItem('theo_favoritos') || '[]');
+let stats = JSON.parse(localStorage.getItem('theo_stats') || '{"questions":0,"verses":0}');
 let isListening = false;
-let currentUtterance = null;
-let spanishVoice = null;
-let resumeInterval = null;
 let isSpeaking = false;
+let currentPanel = 'history';
+let recognition = null;
+let synth = window.speechSynthesis;
+let resumeInterval = null;
 
-let historial = JSON.parse(localStorage.getItem('consultas_historial') || '[]');
-let favoritos = JSON.parse(localStorage.getItem('consultas_favoritos') || '[]');
-let panelActual = 'historial';
+// ============================================
+// ELEMENTOS DOM
+// ============================================
+const messagesContainer = document.getElementById('messagesContainer');
+const chatInput = document.getElementById('chatInput');
+const sendBtn = document.getElementById('sendBtn');
+const micBtn = document.getElementById('micBtn');
+const fabMic = document.getElementById('fabMic');
+const micStatus = document.getElementById('micStatus');
+const talkingWaves = document.getElementById('talkingWaves');
+const speechBubble = document.getElementById('speechBubble');
+const historyBtn = document.getElementById('historyBtn');
+const favBtn = document.getElementById('favBtn');
+const historyBadge = document.getElementById('historyBadge');
+const favBadge = document.getElementById('favBadge');
+const sidePanel = document.getElementById('sidePanel');
+const overlay = document.getElementById('overlay');
+const closePanel = document.getElementById('closePanel');
+const panelTitle = document.getElementById('panelTitle');
+const panelContent = document.getElementById('panelContent');
+const searchInput = document.getElementById('searchInput');
+const exportBtn = document.getElementById('exportBtn');
+const clearBtn = document.getElementById('clearBtn');
+const themeToggle = document.getElementById('themeToggle');
+const welcomeMessage = document.getElementById('welcomeMessage');
+const toast = document.getElementById('toast');
+const statQuestions = document.getElementById('statQuestions');
+const statVerses = document.getElementById('statVerses');
+const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+const characterSection = document.getElementById('characterSection');
 
 // ============================================
 // INICIALIZACIÓN
 // ============================================
+function init() {
+    updateBadges();
+    updateStats();
+    loadTheme();
+    initSpeechRecognition();
+    setupEventListeners();
+}
+
+function loadTheme() {
+    const theme = localStorage.getItem('theo_theme') || 'light';
+    document.documentElement.setAttribute('data-theme', theme);
+    themeToggle.textContent = theme === 'dark' ? '☀️' : '🌙';
+}
+
+function updateBadges() {
+    historyBadge.textContent = historial.length;
+    favBadge.textContent = favoritos.length;
+}
+
+function updateStats() {
+    statQuestions.textContent = stats.questions;
+    statVerses.textContent = stats.verses;
+}
+
+function showToast(message) {
+    toast.textContent = message;
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), 3000);
+}
+
+// ============================================
+// RECONOCIMIENTO DE VOZ
+// ============================================
 function initSpeechRecognition() {
-    if (!SpeechRecognition) {
-        console.warn('Navegador no soporta reconocimiento de voz');
-        return null;
-    }
-    
-    recognition = new SpeechRecognition();
-    recognition.lang = 'es-ES';
-    recognition.continuous = false;
-    recognition.interimResults = false;
-    recognition.maxAlternatives = 1;
-    
-    recognition.onstart = function() {
-        isListening = true;
-        updateMicButton(true);
-        updateSpeechBubble('Te escucho... habla ahora 🎤');
-        updateMicStatus('Escuchando tu pregunta...');
-        vibrar(50);
-    };
-    
-    recognition.onresult = function(event) {
-        const transcript = event.results[0][0].transcript;
-        console.log('Pregunta reconocida:', transcript);
-        if (transcript.trim()) {
-            document.getElementById('chatInput').value = transcript;
-            setTimeout(() => enviarMensaje(), 500);
-        }
-    };
-    
-    recognition.onerror = function(event) {
-        console.error('Error:', event.error);
-        updateMicButton(false);
-        let errorMessage = '';
-        switch(event.error) {
-            case 'no-speech': errorMessage = 'No se detectó voz. Intenta de nuevo.'; break;
-            case 'audio-capture': errorMessage = 'No se detectó micrófono.'; break;
-            case 'not-allowed': errorMessage = 'Permiso de micrófono denegado.'; break;
-            default: errorMessage = 'Error al escuchar. Intenta de nuevo.';
-        }
-        updateSpeechBubble(errorMessage);
-        updateMicStatus(errorMessage);
-        setTimeout(() => {
-            updateSpeechBubble('¡Toca el micrófono y hazme tu pregunta! 🎤');
-            updateMicStatus('');
-        }, 3000);
-    };
-    
-    recognition.onend = function() {
-        isListening = false;
-        updateMicButton(false);
-        updateMicStatus('');
-    };
-    
-    return recognition;
-}
+    if ('webkitSpeechRecognition' in window || 'SpeechRecognition' in window) {
+        const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+        recognition = new SpeechRecognition();
+        recognition.lang = 'es-ES';
+        recognition.continuous = false;
+        recognition.interimResults = false;
 
-function cargarVoces() {
-    const voices = speechSynthesis.getVoices();
-    spanishVoice = voices.find(voice => voice.lang.includes('es')) || voices[0];
-}
+        recognition.onstart = () => {
+            isListening = true;
+            micBtn.classList.add('listening');
+            fabMic.classList.add('listening');
+            micStatus.textContent = '🎙️ Escuchando... Habla ahora';
+            micStatus.classList.add('active');
+            micBtn.innerHTML = '⏹️ Detener';
+        };
 
-if (speechSynthesis.onvoiceschanged !== undefined) {
-    speechSynthesis.onvoiceschanged = cargarVoces;
-}
-cargarVoces();
+        recognition.onresult = (event) => {
+            const transcript = event.results[0][0].transcript;
+            chatInput.value = transcript;
+            stopListening();
+            setTimeout(() => sendMessage(), 500);
+        };
 
-// ============================================
-// TEMA
-// ============================================
-function initTheme() {
-    const savedTheme = localStorage.getItem('consultas_theme') || 'light';
-    document.documentElement.setAttribute('data-theme', savedTheme);
-    document.getElementById('themeIcon').textContent = savedTheme === 'dark' ? '☀️' : '🌙';
-}
+        recognition.onerror = (event) => {
+            console.error('Error de reconocimiento:', event.error);
+            stopListening();
+            if (event.error === 'no-speech') {
+                showToast('No se detectó voz. Intenta de nuevo.');
+            } else if (event.error === 'not-allowed') {
+                showToast('Permiso de micrófono denegado.');
+            }
+        };
 
-document.getElementById('themeToggle').addEventListener('click', () => {
-    const current = document.documentElement.getAttribute('data-theme');
-    const newTheme = current === 'dark' ? 'light' : 'dark';
-    document.documentElement.setAttribute('data-theme', newTheme);
-    localStorage.setItem('consultas_theme', newTheme);
-    document.getElementById('themeIcon').textContent = newTheme === 'dark' ? '☀️' : '🌙';
-});
-
-initTheme();
-
-// ============================================
-// HISTORIAL Y FAVORITOS
-// ============================================
-function guardarEnHistorial(pregunta, respuesta, tipo) {
-    const entrada = {
-        id: Date.now(),
-        pregunta: pregunta,
-        respuesta: respuesta,
-        tipo: tipo,
-        timestamp: new Date().toISOString()
-    };
-    historial.unshift(entrada);
-    if (historial.length > 100) historial.pop();
-    localStorage.setItem('consultas_historial', JSON.stringify(historial));
-    actualizarBadges();
-}
-
-function toggleFavorito(id) {
-    const index = favoritos.findIndex(f => f.id === id);
-    if (index > -1) {
-        favoritos.splice(index, 1);
-        mostrarToast('Eliminado de favoritos');
+        recognition.onend = () => {
+            if (isListening) {
+                stopListening();
+            }
+        };
     } else {
-        const item = historial.find(h => h.id === id);
-        if (item) {
-            favoritos.unshift({...item});
-            mostrarToast('⭐ Agregado a favoritos');
-            vibrar([50, 50, 50]);
-        }
-    }
-    localStorage.setItem('consultas_favoritos', JSON.stringify(favoritos));
-    actualizarBadges();
-    renderPanel();
-}
-
-function actualizarBadges() {
-    document.getElementById('historyBadge').textContent = historial.length;
-    document.getElementById('favoritesBadge').textContent = favoritos.length;
-    document.getElementById('statQuestions').textContent = historial.length;
-    document.getElementById('statVerses').textContent = historial.filter(h => h.tipo === 'versiculo').length;
-}
-
-function renderPanel() {
-    const content = document.getElementById('sidePanelContent');
-    const title = document.getElementById('sidePanelTitle');
-    const actions = document.getElementById('panelActions');
-    if (panelActual === 'historial') {
-        title.textContent = '📜 Historial';
-        actions.style.display = 'flex';
-        renderLista(historial, content, 'No hay consultas aún');
-    } else {
-        title.textContent = '⭐ Favoritos';
-        actions.style.display = 'none';
-        renderLista(favoritos, content, 'No hay favoritos aún');
+        micBtn.style.display = 'none';
+        fabMic.style.display = 'none';
+        micStatus.textContent = 'Reconocimiento de voz no soportado';
     }
 }
 
-function renderLista(lista, container, emptyMsg) {
-    if (lista.length === 0) {
-        container.innerHTML = `<div class="empty-state"><p>${emptyMsg}</p></div>`;
-        return;
-    }
-    container.innerHTML = lista.map(item => {
-        const fecha = new Date(item.timestamp);
-        const fechaStr = fecha.toLocaleDateString('es-ES', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
-        const esFav = favoritos.some(f => f.id === item.id);
-        const respuestaCorta = item.respuesta.replace(/<[^>]*>/g, '').substring(0, 100) + '...';
-        return `
-            <div class="history-item ${esFav ? 'favorito' : ''}" onclick="cargarDesdeHistorial(${item.id})">
-                <div class="h-question">${item.pregunta}</div>
-                <div class="h-answer">${respuestaCorta}</div>
-                <div class="h-time">${fechaStr} ${esFav ? '⭐' : ''}</div>
-            </div>
-        `;
-    }).join('');
-}
-
-function cargarDesdeHistorial(id) {
-    const item = historial.find(h => h.id === id) || favoritos.find(f => f.id === id);
-    if (item) {
-        document.getElementById('chatInput').value = item.pregunta;
-        cerrarPanel();
-        enviarMensaje();
-    }
-}
-
-function filtrarPanel() {
-    const query = document.getElementById('searchPanel').value.toLowerCase();
-    const lista = panelActual === 'historial' ? historial : favoritos;
-    const filtrada = lista.filter(item => 
-        item.pregunta.toLowerCase().includes(query) || 
-        item.respuesta.toLowerCase().includes(query)
-    );
-    renderLista(filtrada, document.getElementById('sidePanelContent'), 'Sin resultados');
-}
-
-function exportarHistorial() {
-    if (historial.length === 0) {
-        mostrarToast('No hay historial para exportar');
-        return;
-    }
-    let texto = 'CONSULTAS BÍBLICAS - HISTORIAL\n================================\n\n';
-    texto += `Total de consultas: ${historial.length}\n`;
-    texto += `Exportado: ${new Date().toLocaleString('es-ES')}\n\n`;
-    historial.forEach((item, i) => {
-        const fecha = new Date(item.timestamp).toLocaleString('es-ES');
-        texto += `--- Consulta #${i + 1} ---\n`;
-        texto += `Fecha: ${fecha}\n`;
-        texto += `Pregunta: ${item.pregunta}\n`;
-        texto += `Respuesta: ${item.respuesta.replace(/<[^>]*>/g, '')}\n\n`;
-    });
-    const blob = new Blob([texto], { type: 'text/plain;charset=utf-8' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `consultas_biblicas_${Date.now()}.txt`;
-    a.click();
-    URL.revokeObjectURL(url);
-    mostrarToast('📥 Historial exportado');
-}
-
-function limpiarHistorial() {
-    if (historial.length === 0) {
-        mostrarToast('El historial ya está vacío');
-        return;
-    }
-    if (confirm('¿Estás seguro de borrar todo el historial? Esta acción no se puede deshacer.')) {
-        historial = [];
-        localStorage.setItem('consultas_historial', JSON.stringify(historial));
-        actualizarBadges();
-        renderPanel();
-        mostrarToast('🗑️ Historial borrado');
-        vibrar([100, 50, 100]);
-    }
-}
-
-// ============================================
-// PANEL LATERAL
-// ============================================
-document.getElementById('historyToggle').addEventListener('click', () => {
-    panelActual = 'historial';
-    renderPanel();
-    abrirPanel();
-});
-
-document.getElementById('favoritesToggle').addEventListener('click', () => {
-    panelActual = 'favoritos';
-    renderPanel();
-    abrirPanel();
-});
-
-function abrirPanel() {
-    document.getElementById('sidePanel').classList.add('open');
-    crearOverlay();
-}
-
-function cerrarPanel() {
-    document.getElementById('sidePanel').classList.remove('open');
-    const overlay = document.querySelector('.overlay');
-    if (overlay) overlay.remove();
-}
-
-function crearOverlay() {
-    if (!document.querySelector('.overlay')) {
-        const overlay = document.createElement('div');
-        overlay.className = 'overlay active';
-        overlay.onclick = cerrarPanel;
-        document.body.appendChild(overlay);
-    }
-}
-
-// ============================================
-// MICRÓFONO
-// ============================================
-function toggleMicrophone() {
-    if (!recognition) recognition = initSpeechRecognition();
-    if (!recognition) {
-        alert('Tu navegador no soporta reconocimiento de voz. Usa Chrome o Edge.');
-        return;
-    }
-    if (isListening) {
-        recognition.stop();
-        updateMicButton(false);
-        updateSpeechBubble('¡Toca el micrófono y hazme tu pregunta! 🎤');
-        updateMicStatus('');
-    } else {
+function startListening() {
+    if (recognition && !isListening) {
         try {
             recognition.start();
-        } catch (error) {
-            console.error('Error:', error);
-            updateSpeechBubble('Error con el micrófono.');
+        } catch (e) {
+            console.error(e);
         }
     }
 }
 
-function updateMicButton(listening) {
-    const micButton = document.getElementById('micButton');
-    const micText = document.getElementById('micText');
-    const fabMic = document.getElementById('fabMic');
-    if (listening) {
-        micButton.classList.add('listening');
-        micText.textContent = 'Escuchando...';
-        fabMic.classList.add('listening');
-    } else {
-        micButton.classList.remove('listening');
-        micText.textContent = 'Preguntar con voz';
-        fabMic.classList.remove('listening');
-    }
-}
-
-function updateSpeechBubble(text) {
-    document.getElementById('speechBubble').textContent = text;
-}
-
-function updateMicStatus(text) {
-    const status = document.getElementById('micStatus');
-    if (text) {
-        status.textContent = text;
-        status.classList.add('active');
-    } else {
-        status.textContent = '';
-        status.classList.remove('active');
+function stopListening() {
+    isListening = false;
+    micBtn.classList.remove('listening');
+    fabMic.classList.remove('listening');
+    micStatus.textContent = 'Toca el micrófono para hablar';
+    micStatus.classList.remove('active');
+    micBtn.innerHTML = '🎤 Preguntar con voz';
+    if (recognition) {
+        try { recognition.stop(); } catch(e) {}
     }
 }
 
 // ============================================
-// CHAT
+// SÍNTESIS DE VOZ (SIN CORTES)
 // ============================================
-document.getElementById('chatInput').addEventListener('keypress', function(e) {
-    if (e.key === 'Enter') enviarMensaje();
-});
-
-function enviarPreguntaRapida(pregunta) {
-    document.getElementById('chatInput').value = pregunta;
-    enviarMensaje();
-}
-
-function enviarMensaje() {
-    const input = document.getElementById('chatInput');
-    const mensaje = input.value.trim();
-    if (!mensaje) return;
-    
-    speechSynthesis.cancel();
+function speak(text) {
+    if (!synth) return;
+    synth.cancel();
     detenerResumeInterval();
-    isSpeaking = false;
-    document.getElementById('stopBtn').style.display = 'none';
-    document.getElementById('talkingWaves').classList.remove('active');
     
-    agregarMensaje(mensaje, 'user');
-    input.value = '';
-    
-    const sendBtn = document.getElementById('sendBtn');
-    sendBtn.disabled = true;
-    mostrarTypingIndicator();
-    
-    setTimeout(() => {
-        procesarPregunta(mensaje);
-        sendBtn.disabled = false;
-    }, 800);
-}
-
-function agregarMensaje(texto, tipo, esVersiculo = false, esTema = false) {
-    const container = document.getElementById('messagesContainer');
-    const welcome = container.querySelector('.welcome-message');
-    if (welcome) welcome.remove();
-    
-    const messageDiv = document.createElement('div');
-    messageDiv.className = `message ${tipo}`;
-    const avatar = tipo === 'bot' ? '👴' : '👤';
-    
-    let accionesHTML = '';
-    if (tipo === 'bot') {
-        accionesHTML = `
-            <div class="message-actions">
-                <button class="msg-action-btn" onclick="copiarMensaje(this)">📋 Copiar</button>
-                <button class="msg-action-btn" onclick="compartirMensaje(this)">📤 Compartir</button>
-            </div>
-        `;
-    }
-    
-    messageDiv.innerHTML = `
-        <div class="message-avatar">${avatar}</div>
-        <div>
-            <div class="message-content ${esVersiculo ? 'verse' : ''}">${texto}</div>
-            ${accionesHTML}
-        </div>
-    `;
-    
-    container.appendChild(messageDiv);
-    container.scrollTop = container.scrollHeight;
-    return messageDiv;
-}
-
-function copiarMensaje(btn) {
-    const content = btn.closest('.message').querySelector('.message-content').innerText;
-    navigator.clipboard.writeText(content).then(() => {
-        const original = btn.innerHTML;
-        btn.innerHTML = '✓ Copiado';
-        setTimeout(() => btn.innerHTML = original, 1500);
-        mostrarToast('📋 Copiado al portapapeles');
-    });
-}
-
-function compartirMensaje(btn) {
-    const content = btn.closest('.message').querySelector('.message-content').innerText;
-    const textoCompleto = `${content}\n\n— Consultas Bíblicas net12`;
-    if (navigator.share) {
-        navigator.share({ title: 'Consulta Bíblica', text: textoCompleto }).catch(() => {});
-    } else {
-        const url = `https://wa.me/?text=${encodeURIComponent(textoCompleto)}`;
-        window.open(url, '_blank');
-    }
-}
-
-function mostrarTypingIndicator() {
-    const container = document.getElementById('messagesContainer');
-    const typingDiv = document.createElement('div');
-    typingDiv.className = 'message bot';
-    typingDiv.id = 'typingIndicator';
-    typingDiv.innerHTML = `
-        <div class="message-avatar">👴</div>
-        <div class="typing-indicator"><span></span><span></span><span></span></div>
-    `;
-    container.appendChild(typingDiv);
-    container.scrollTop = container.scrollHeight;
-}
-
-function ocultarTypingIndicator() {
-    const typing = document.getElementById('typingIndicator');
-    if (typing) typing.remove();
-}
-
-// ============================================
-// 🗨️ PROCESAMIENTO INTELIGENTE DE CONVERSACIÓN
-// ============================================
-function procesarPregunta(pregunta) {
-    ocultarTypingIndicator();
-    const preguntaLower = pregunta.toLowerCase().trim();
-    
-    // 1. Primero verificar si es una referencia de versículo específica
-    const versiculo = buscarVersiculo(preguntaLower);
-    if (versiculo) {
-        const respuestaHTML = `<span class="verse-reference">📖 ${versiculo.referencia}</span>"${versiculo.texto}"`;
-        agregarMensaje(respuestaHTML, 'bot', true);
-        guardarEnHistorial(pregunta, `${versiculo.referencia}: ${versiculo.texto}`, 'versiculo');
-        leerEnVozAlta(`${versiculo.referencia}. ${versiculo.texto}`);
-        updateSpeechBubble('¡Aquí está tu versículo! 📖');
-        return;
-    }
-    
-    // 2. Buscar en respuestas temáticas bíblicas
-    for (const clave in bibliaDB.respuestas) {
-        const tema = bibliaDB.respuestas[clave];
-        if (preguntaLower.includes(tema.pregunta) || 
-            preguntaLower.includes(clave) ||
-            tema.pregunta.split(' ').some(palabra => palabra.length > 3 && preguntaLower.includes(palabra))) {
-            
-            let respuestaCompleta = tema.respuesta;
-            if (tema.versiculos && tema.versiculos.length > 0) {
-                respuestaCompleta += '\n\n<b>Versículos relacionados:</b>\n';
-                tema.versiculos.forEach(ref => {
-                    const vers = bibliaDB.versiculos[ref];
-                    if (vers) respuestaCompleta += `\n📖 ${vers.referencia}`;
-                });
-            }
-            agregarMensaje(respuestaCompleta.replace(/\n/g, '<br>'), 'bot', false, true);
-            guardarEnHistorial(pregunta, tema.respuesta, 'tema');
-            leerEnVozAlta(tema.respuesta);
-            updateSpeechBubble('¡Espero que te ayude! 🙏');
-            return;
-        }
-    }
-    
-    // 3. 🗨️ Buscar en conversaciones amigables
-    const respuestaConversacion = buscarConversacion(preguntaLower);
-    if (respuestaConversacion) {
-        agregarMensaje(respuestaConversacion, 'bot');
-        guardarEnHistorial(pregunta, respuestaConversacion, 'conversacion');
-        leerEnVozAlta(respuestaConversacion);
-        updateSpeechBubble('¡Me gusta charlar contigo! 😊');
-        return;
-    }
-    
-    // 4. Respuesta por defecto amigable
-    const respuestaDefault = "Hijo mío, esa es una pregunta muy interesante. Aunque no tengo una respuesta específica para eso, te recomiendo buscar en la Biblia con oración y pedir sabiduría a Dios, pues él da a todos abundantemente. Recuerda que la Palabra de Dios es lámpara a nuestros pies y lumbrera a nuestro camino. ¿Hay algún tema específico sobre el que te gustaría hablar? Puedo ayudarte con amor, fe, salvación, familia, trabajo, salud, o simplemente charlar contigo.";
-    agregarMensaje(respuestaDefault, 'bot');
-    guardarEnHistorial(pregunta, respuestaDefault, 'general');
-    leerEnVozAlta(respuestaDefault);
-    updateSpeechBubble('¿Tienes otra pregunta? 🤔');
-}
-
-// ============================================
-// 🗨️ BUSCADOR DE CONVERSACIONES AMIGABLES
-// ============================================
-function buscarConversacion(texto) {
-    // Recorrer cada categoría de conversación
-    for (const categoria in conversacionDB) {
-        const datos = conversacionDB[categoria];
-        const palabras = datos.palabras;
-        
-        // Verificar si alguna palabra clave está en el texto
-        const coincide = palabras.some(palabra => texto.includes(palabra));
-        
-        if (coincide) {
-            // Si las respuestas son un array simple, elegir una al azar
-            if (Array.isArray(datos.respuestas)) {
-                return datos.respuestas[Math.floor(Math.random() * datos.respuestas.length)];
-            }
-            
-            // Si las respuestas son un objeto (subcategorías), buscar la más específica
-            if (typeof datos.respuestas === 'object' && !Array.isArray(datos.respuestas)) {
-                // Buscar subcategoría específica
-                for (const subcat in datos.respuestas) {
-                    if (texto.includes(subcat)) {
-                        const respuestas = datos.respuestas[subcat];
-                        return respuestas[Math.floor(Math.random() * respuestas.length)];
-                    }
-                }
-                // Si no hay subcategoría específica, usar 'default' si existe
-                if (datos.respuestas.default) {
-                    const respuestas = datos.respuestas.default;
-                    return respuestas[Math.floor(Math.random() * respuestas.length)];
-                }
-                // Si no hay default, tomar la primera subcategoría disponible
-                const primeraKey = Object.keys(datos.respuestas)[0];
-                const respuestas = datos.respuestas[primeraKey];
-                return respuestas[Math.floor(Math.random() * respuestas.length)];
-            }
-        }
-    }
-    return null;
-}
-
-function buscarVersiculo(texto) {
-    texto = texto.toLowerCase().replace(/[¿?]/g, '').replace(/versículo|versiculo|capítulo|capitulo/g, '').trim();
-    if (bibliaDB.versiculos[texto]) return bibliaDB.versiculos[texto];
-    for (const clave in bibliaDB.versiculos) {
-        if (texto.includes(clave) || clave.includes(texto)) return bibliaDB.versiculos[clave];
-    }
-    return null;
-}
-
-// ============================================
-// VOZ SIN CORTES
-// ============================================
-function leerEnVozAlta(texto) {
-    speechSynthesis.cancel();
-    detenerResumeInterval();
-    texto = texto.replace(/<[^>]*>/g, '').replace(/📖/g, '').replace(/\n/g, '. ');
-    const oraciones = dividirEnOraciones(texto);
+    const textoLimpio = text.replace(/<[^>]*>/g, '').replace(/📖/g, '').replace(/\n/g, '. ');
+    const oraciones = dividirEnOraciones(textoLimpio);
     
     let indiceActual = 0;
     isSpeaking = true;
-    updateSpeechBubble('Déjame leerte esto... 📖');
-    document.getElementById('stopBtn').style.display = 'flex';
-    document.getElementById('talkingWaves').classList.add('active');
+    talkingWaves.classList.add('active');
     
     function leerSiguienteOracion() {
         if (indiceActual >= oraciones.length) {
             isSpeaking = false;
-            updateSpeechBubble('¡Toca el micrófono para otra pregunta! 🎤');
+            talkingWaves.classList.remove('active');
             detenerResumeInterval();
-            document.getElementById('stopBtn').style.display = 'none';
-            document.getElementById('talkingWaves').classList.remove('active');
             return;
         }
+        
         const oracion = oraciones[indiceActual].trim();
         if (oracion === '') {
             indiceActual++;
             leerSiguienteOracion();
             return;
         }
+        
         const utterance = new SpeechSynthesisUtterance(oracion);
         utterance.lang = 'es-ES';
         utterance.rate = 0.85;
         utterance.pitch = 0.8;
         utterance.volume = 1;
-        if (spanishVoice) utterance.voice = spanishVoice;
+        
         utterance.onend = function() {
             indiceActual++;
             setTimeout(leerSiguienteOracion, 100);
         };
+        
         utterance.onerror = function() {
             indiceActual++;
             setTimeout(leerSiguienteOracion, 100);
         };
+        
         iniciarResumeInterval();
-        speechSynthesis.speak(utterance);
-        currentUtterance = utterance;
+        synth.speak(utterance);
     }
+    
     leerSiguienteOracion();
-}
-
-function detenerVoz() {
-    speechSynthesis.cancel();
-    detenerResumeInterval();
-    isSpeaking = false;
-    document.getElementById('stopBtn').style.display = 'none';
-    document.getElementById('talkingWaves').classList.remove('active');
-    updateSpeechBubble('¡Toca el micrófono para otra pregunta! 🎤');
-    mostrarToast('⏹️ Voz detenida');
 }
 
 function iniciarResumeInterval() {
     detenerResumeInterval();
     resumeInterval = setInterval(() => {
-        if (speechSynthesis.speaking && !speechSynthesis.paused) {
-            speechSynthesis.pause();
-            speechSynthesis.resume();
+        if (synth.speaking && !synth.paused) {
+            synth.pause();
+            synth.resume();
         }
     }, 10000);
 }
@@ -867,44 +607,399 @@ function dividirEnOraciones(texto) {
     return [texto];
 }
 
-// ============================================
-// UTILIDADES
-// ============================================
-function vibrar(pattern) {
-    if (navigator.vibrate) navigator.vibrate(pattern);
+function stopSpeaking() {
+    if (synth) {
+        synth.cancel();
+        detenerResumeInterval();
+        isSpeaking = false;
+        talkingWaves.classList.remove('active');
+    }
 }
 
-function mostrarToast(mensaje) {
-    const toast = document.createElement('div');
-    toast.className = 'toast';
-    toast.textContent = mensaje;
-    document.body.appendChild(toast);
-    setTimeout(() => toast.classList.add('show'), 10);
+// ============================================
+// PROCESAMIENTO DE MENSAJES
+// ============================================
+function processMessage(input) {
+    const normalizedInput = input.toLowerCase()
+        .replace(/[¿?¡!.,;:]/g, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+
+    // Buscar versículo directo
+    const verseMatch = normalizedInput.match(/(\d?\s*\w+\s+\d+:\d+(?:-\d+)?)/);
+    if (verseMatch) {
+        const verseKey = verseMatch[1].replace(/\s+/g, ' ').trim();
+        if (bibliaDB.versiculos[verseKey]) {
+            const verse = bibliaDB.versiculos[verseKey];
+            stats.verses++;
+            saveStats();
+            return {
+                type: 'verse',
+                text: verse.texto,
+                reference: verse.referencia
+            };
+        }
+    }
+
+    // Buscar en respuestas bíblicas
+    for (const key in bibliaDB.respuestas) {
+        const item = bibliaDB.respuestas[key];
+        if (normalizedInput.includes(item.pregunta.toLowerCase())) {
+            stats.verses += item.versiculos.length;
+            saveStats();
+            return {
+                type: 'biblical',
+                text: item.respuesta,
+                versiculos: item.versiculos
+            };
+        }
+    }
+
+    // Buscar en conversaciones
+    for (const category in conversacionDB) {
+        const cat = conversacionDB[category];
+        for (const palabra of cat.palabras) {
+            if (normalizedInput.includes(palabra.toLowerCase())) {
+                const respuesta = cat.respuestas[Math.floor(Math.random() * cat.respuestas.length)];
+                return { type: 'chat', text: respuesta };
+            }
+        }
+    }
+
+    // Respuesta por defecto
+    const defaultResponses = [
+        "Interesante pregunta, hermano. Aunque no tengo una respuesta específica en mi base de datos, te animo a buscar en la Biblia. 'Lámpara es a mis pies tu palabra, y lumbrera a mi camino' (Salmos 119:105). ¿Puedes reformular tu pregunta?",
+        "Hermano, esa es una pregunta profunda. Te sugiero que la lleves en oración al Señor. 'Si alguno de vosotros tiene falta de sabiduría, pídala a Dios' (Santiago 1:5). ¿Hay algo más en lo que pueda ayudarte?",
+        "No estoy seguro de entender completamente tu pregunta, hermano. ¿Podrías reformularla? Estoy aquí para ayudarte con temas bíblicos, consejos, o simplemente para charlar."
+    ];
+    return { type: 'chat', text: defaultResponses[Math.floor(Math.random() * defaultResponses.length)] };
+}
+
+function saveStats() {
+    localStorage.setItem('theo_stats', JSON.stringify(stats));
+    updateStats();
+}
+
+function addToHistorial(question, answer, isFavorite = false) {
+    const item = {
+        question,
+        answer,
+        time: new Date().toISOString(),
+        favorite: isFavorite
+    };
+    historial.unshift(item);
+    if (historial.length > 100) historial.pop();
+    localStorage.setItem('theo_historial', JSON.stringify(historial));
+    updateBadges();
+}
+
+function toggleFavorite(index) {
+    if (favoritos.includes(index)) {
+        favoritos = favoritos.filter(i => i !== index);
+        showToast('Eliminado de favoritos');
+    } else {
+        favoritos.push(index);
+        showToast('⭐ Añadido a favoritos');
+    }
+    localStorage.setItem('theo_favoritos', JSON.stringify(favoritos));
+    updateBadges();
+    renderPanel();
+}
+
+// ============================================
+// RENDERIZADO DE MENSAJES
+// ============================================
+function addMessage(content, type, reference = null, versiculos = null, msgIndex = null) {
+    if (welcomeMessage) {
+        welcomeMessage.style.display = 'none';
+    }
+
+    const messageDiv = document.createElement('div');
+    messageDiv.className = `message ${type}`;
+
+    const avatar = document.createElement('div');
+    avatar.className = 'message-avatar';
+    avatar.textContent = type === 'bot' ? '📖' : '👤';
+
+    const contentDiv = document.createElement('div');
+    contentDiv.className = 'message-content';
+    if (type === 'bot' && reference) {
+        contentDiv.classList.add('verse');
+        const refSpan = document.createElement('span');
+        refSpan.className = 'verse-reference';
+        refSpan.textContent = `📖 ${reference}`;
+        contentDiv.appendChild(refSpan);
+    }
+    contentDiv.innerHTML += content.replace(/\n/g, '<br>');
+
+    if (type === 'bot' && versiculos && versiculos.length > 0) {
+        const actionsDiv = document.createElement('div');
+        actionsDiv.className = 'message-actions';
+        versiculos.forEach(v => {
+            const btn = document.createElement('button');
+            btn.className = 'msg-action-btn';
+            btn.textContent = `📖 ${bibliaDB.versiculos[v]?.referencia || v}`;
+            btn.onclick = () => {
+                const verse = bibliaDB.versiculos[v];
+                if (verse) {
+                    addMessage(verse.texto, 'bot', verse.referencia);
+                    speak(verse.texto);
+                }
+            };
+            actionsDiv.appendChild(btn);
+        });
+        contentDiv.appendChild(actionsDiv);
+    }
+
+    if (type === 'bot' && msgIndex !== null) {
+        const actionsDiv = document.createElement('div');
+        actionsDiv.className = 'message-actions';
+        const favBtn2 = document.createElement('button');
+        favBtn2.className = 'msg-action-btn';
+        const isFav = favoritos.includes(msgIndex);
+        favBtn2.textContent = isFav ? '⭐ Favorito' : '☆ Favorito';
+        if (isFav) favBtn2.classList.add('fav-active');
+        favBtn2.onclick = () => toggleFavorite(msgIndex);
+        actionsDiv.appendChild(favBtn2);
+        
+        const speakBtn = document.createElement('button');
+        speakBtn.className = 'msg-action-btn';
+        speakBtn.textContent = '🔊 Escuchar';
+        speakBtn.onclick = () => speak(content);
+        actionsDiv.appendChild(speakBtn);
+        contentDiv.appendChild(actionsDiv);
+    }
+
+    messageDiv.appendChild(avatar);
+    messageDiv.appendChild(contentDiv);
+    messagesContainer.appendChild(messageDiv);
+    messagesContainer.scrollTop = messagesContainer.scrollHeight;
+}
+
+function showTyping() {
+    const typingDiv = document.createElement('div');
+    typingDiv.className = 'message bot';
+    typingDiv.id = 'typingIndicator';
+    typingDiv.innerHTML = `
+        <div class="message-avatar">📖</div>
+        <div class="typing-indicator">
+            <span></span><span></span><span></span>
+        </div>
+    `;
+    messagesContainer.appendChild(typingDiv);
+    messagesContainer.scrollTop = messagesContainer.scrollHeight;
+}
+
+function removeTyping() {
+    const typing = document.getElementById('typingIndicator');
+    if (typing) typing.remove();
+}
+
+function sendMessage() {
+    const text = chatInput.value.trim();
+    if (!text) return;
+
+    chatInput.value = '';
+    addMessage(text, 'user');
+    showTyping();
+
+    stats.questions++;
+    saveStats();
+
+    const delay = 800 + Math.random() * 1200;
     setTimeout(() => {
-        toast.classList.remove('show');
-        setTimeout(() => toast.remove(), 300);
-    }, 2500);
+        removeTyping();
+        const response = processMessage(text);
+        const msgIndex = historial.length;
+        
+        if (response.type === 'verse') {
+            addMessage(response.text, 'bot', response.reference, null, msgIndex);
+            speak(response.text);
+        } else if (response.type === 'biblical') {
+            addMessage(response.text, 'bot', null, response.versiculos, msgIndex);
+            speak(response.text);
+        } else {
+            addMessage(response.text, 'bot', null, null, msgIndex);
+            speak(response.text);
+        }
+
+        addToHistorial(text, response.text);
+        updateSpeechBubble(response.text);
+    }, delay);
 }
 
-function toggleCharacter() {
-    document.getElementById('characterSection').classList.toggle('mobile-open');
+function updateSpeechBubble(text) {
+    const shortText = text.substring(0, 80) + (text.length > 80 ? '...' : '');
+    speechBubble.textContent = shortText;
 }
 
 // ============================================
-// INICIALIZACIÓN FINAL
+// PANEL LATERAL
 // ============================================
-window.addEventListener('load', () => {
-    initSpeechRecognition();
-    actualizarBadges();
+function openPanel(type) {
+    currentPanel = type;
+    panelTitle.textContent = type === 'history' ? '📜 Historial' : '⭐ Favoritos';
+    sidePanel.classList.add('open');
+    overlay.classList.add('active');
+    renderPanel();
+}
+
+function closePanelFn() {
+    sidePanel.classList.remove('open');
+    overlay.classList.remove('active');
+}
+
+function renderPanel() {
+    let items = currentPanel === 'history' ? historial : historial.filter((_, i) => favoritos.includes(i));
+    const searchTerm = searchInput.value.toLowerCase();
     
-    setTimeout(() => {
-        const bienvenida = "¡Bienvenido, hijo mío! Soy THEO, tu amigo y guía bíblico. Puedes preguntarme sobre la Biblia, o simplemente charlar conmigo sobre lo que quieras: cómo te sientes, tu familia, tu trabajo, o cualquier cosa que tengas en el corazón. Estoy aquí para ti. ¿En qué puedo ayudarte hoy?";
-        agregarMensaje(bienvenida, 'bot');
-        leerEnVozAlta(bienvenida);
-    }, 500);
-});
+    if (searchTerm) {
+        items = items.filter(item => 
+            item.question.toLowerCase().includes(searchTerm) || 
+            item.answer.toLowerCase().includes(searchTerm)
+        );
+    }
 
-window.addEventListener('beforeunload', () => {
-    speechSynthesis.cancel();
-    detenerResumeInterval();
-});
+    if (items.length === 0) {
+        panelContent.innerHTML = `
+            <div class="empty-state">
+                <p>${currentPanel === 'history' ? 'Aún no hay consultas' : 'No hay favoritos aún'}</p>
+                <p>¡Toca el micrófono y hazme tu pregunta! 🎤</p>
+            </div>
+        `;
+        return;
+    }
+
+    panelContent.innerHTML = items.map((item, idx) => {
+        const realIndex = currentPanel === 'history' ? idx : favoritos[idx];
+        const date = new Date(item.time);
+        const timeStr = date.toLocaleString('es-ES', { 
+            day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' 
+        });
+        const isFav = favoritos.includes(realIndex);
+        return `
+            <div class="history-item ${isFav ? 'favorito' : ''}" data-index="${realIndex}">
+                <div class="h-question">${item.question}</div>
+                <div class="h-answer">${item.answer}</div>
+                <div class="h-time">${timeStr} ${isFav ? '⭐' : ''}</div>
+            </div>
+        `;
+    }).join('');
+
+    panelContent.querySelectorAll('.history-item').forEach(el => {
+        el.addEventListener('click', () => {
+            const idx = parseInt(el.dataset.index);
+            const item = historial[idx];
+            if (item) {
+                chatInput.value = item.question;
+                closePanelFn();
+                sendMessage();
+            }
+        });
+    });
+}
+
+function exportHistory() {
+    if (historial.length === 0) {
+        showToast('No hay historial para exportar');
+        return;
+    }
+    let text = 'CONSULTAS BÍBLICAS - NET12\n';
+    text += 'Exportado: ' + new Date().toLocaleString('es-ES') + '\n';
+    text += '='.repeat(50) + '\n\n';
+    historial.forEach((item, i) => {
+        text += `Consulta #${i + 1}\n`;
+        text += `Pregunta: ${item.question}\n`;
+        text += `Respuesta: ${item.answer}\n`;
+        text += `Fecha: ${new Date(item.time).toLocaleString('es-ES')}\n`;
+        text += '-'.repeat(50) + '\n\n';
+    });
+    
+    const blob = new Blob([text], { type: 'text/plain' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `consultas_biblicas_${Date.now()}.txt`;
+    a.click();
+    URL.revokeObjectURL(url);
+    showToast('📥 Historial exportado');
+}
+
+function clearHistory() {
+    if (confirm('¿Estás seguro de que deseas borrar todo el historial?')) {
+        historial = [];
+        favoritos = [];
+        localStorage.removeItem('theo_historial');
+        localStorage.removeItem('theo_favoritos');
+        updateBadges();
+        renderPanel();
+        showToast('🗑️ Historial limpiado');
+    }
+}
+
+// ============================================
+// EVENT LISTENERS
+// ============================================
+function setupEventListeners() {
+    sendBtn.addEventListener('click', sendMessage);
+    
+    chatInput.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') sendMessage();
+    });
+
+    micBtn.addEventListener('click', () => {
+        if (isListening) {
+            stopListening();
+        } else {
+            startListening();
+        }
+    });
+
+    fabMic.addEventListener('click', () => {
+        if (isListening) {
+            stopListening();
+        } else {
+            startListening();
+        }
+    });
+
+    historyBtn.addEventListener('click', () => openPanel('history'));
+    favBtn.addEventListener('click', () => openPanel('favorites'));
+    closePanel.addEventListener('click', closePanelFn);
+    overlay.addEventListener('click', closePanelFn);
+
+    searchInput.addEventListener('input', renderPanel);
+    exportBtn.addEventListener('click', exportHistory);
+    clearBtn.addEventListener('click', clearHistory);
+
+    themeToggle.addEventListener('click', () => {
+        const current = document.documentElement.getAttribute('data-theme');
+        const newTheme = current === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', newTheme);
+        localStorage.setItem('theo_theme', newTheme);
+        themeToggle.textContent = newTheme === 'dark' ? '☀️' : '🌙';
+    });
+
+    document.querySelectorAll('.quick-question').forEach(btn => {
+        btn.addEventListener('click', () => {
+            chatInput.value = btn.dataset.q;
+            sendMessage();
+        });
+    });
+
+    mobileMenuBtn.addEventListener('click', () => {
+        characterSection.classList.toggle('mobile-open');
+    });
+
+    document.getElementById('theoImage').addEventListener('click', () => {
+        if (isSpeaking) {
+            stopSpeaking();
+            showToast('⏹️ Voz detenida');
+        }
+    });
+}
+
+// ============================================
+// INICIAR APLICACIÓN
+// ============================================
+init();
