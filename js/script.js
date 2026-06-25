@@ -1,4 +1,6 @@
-// Base de datos bíblica completa
+// ============================================
+// BASE DE DATOS BÍBLICA
+// ============================================
 const bibliaDB = {
     versiculos: {
         "juan 3:16": { referencia: "Juan 3:16", texto: "Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna." },
@@ -21,79 +23,217 @@ const bibliaDB = {
         "mateo 6:9-13": { referencia: "Mateo 6:9-13", texto: "Vosotros, pues, oraréis así: Padre nuestro que estás en los cielos, santificado sea tu nombre. Venga tu reino. Hágase tu voluntad, como en el cielo, así también en la tierra. El pan nuestro de cada día, dánoslo hoy. Y perdónanos nuestras deudas, como también nosotros perdonamos a nuestros deudores. Y no nos metas en tentación, mas líbranos del mal; porque tuyo es el reino, y el poder, y la gloria, por todos los siglos. Amén." },
         "santiago 1:5": { referencia: "Santiago 1:5", texto: "Y si alguno de vosotros tiene falta de sabiduría, pídala a Dios, el cual da a todos abundantemente y sin reproche, y le será dada." },
         "hebreos 11:1": { referencia: "Hebreos 11:1", texto: "Es, pues, la fe la certeza de lo que se espera, la convicción de lo que no se ve." },
-        "mateo 28:19-20": { referencia: "Mateo 28:19-20", texto: "Por tanto, id, y haced discípulos a todas las naciones, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo; enseñándoles que guarden todas las cosas que os he mandado; y he aquí yo estoy con vosotros todos los días, hasta el fin del mundo. Amén." },
         "josue 1:9": { referencia: "Josué 1:9", texto: "Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas." },
         "salmos 37:4": { referencia: "Salmos 37:4", texto: "Deléitate así mismo en Jehová, y él te concederá las peticiones de tu corazón." },
         "salmos 27:1": { referencia: "Salmos 27:1", texto: "Jehová es mi luz y mi salvación; ¿de quién temeré? Jehová es la fortaleza de mi vida; ¿de quién he de atemorizarme?" },
         "2 timoteo 1:7": { referencia: "2 Timoteo 1:7", texto: "Porque no nos ha dado Dios espíritu de cobardía, sino de poder, de amor y de dominio propio." },
         "1 pedro 5:7": { referencia: "1 Pedro 5:7", texto: "echando toda vuestra ansiedad sobre él, porque él tiene cuidado de vosotros." },
-        "romanos 12:2": { referencia: "Romanos 12:2", texto: "No os conforméis a este siglo, sino transformaos por medio de la renovación de vuestro entendimiento, para que comprobéis cuál sea la buena voluntad de Dios, agradable y perfecta." },
         "juan 14:27": { referencia: "Juan 14:27", texto: "La paz os dejo, mi paz os doy; yo no os la doy como el mundo la da. No se turbe vuestro corazón, ni tenga miedo." },
         "1 juan 4:8": { referencia: "1 Juan 4:8", texto: "El que no ama, no ha conocido a Dios; porque Dios es amor." },
-        "mateo 6:33": { referencia: "Mateo 6:33", texto: "Mas buscad primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas." },
         "1 juan 1:9": { referencia: "1 Juan 1:9", texto: "Si confesamos nuestros pecados, él es fiel y justo para perdonar nuestros pecados, y limpiarnos de toda maldad." },
-        "efesios 2:10": { referencia: "Efesios 2:10", texto: "Porque somos hechura suya, creados en Cristo Jesús para buenas obras, las cuales Dios preparó de antemano para que anduviésemos en ellas." },
-        "proverbios 3:9": { referencia: "Proverbios 3:9", texto: "Honra a Jehová con tus bienes, y con las primicias de todos tus frutos." },
-        "1 timoteo 6:10": { referencia: "1 Timoteo 6:10", texto: "porque raíz de todos los males es el amor al dinero, el cual codiciando algunos, se extraviaron de la fe, y fueron traspasados de muchos dolores." },
-        "hebreos 13:5": { referencia: "Hebreos 13:5", texto: "Sean vuestras costumbres sin avaricia, contentos con lo que tenéis ahora; porque él dijo: No te desampararé, ni te dejaré." },
-        "proverbios 22:6": { referencia: "Proverbios 22:6", texto: "Instruye al niño en su camino, y aun cuando fuere viejo no se apartará de él." },
-        "1 corintios 10:13": { referencia: "1 Corintios 10:13", texto: "No os ha sobrevenido ninguna tentación que no sea humana; pero fiel es Dios, que no os dejará ser tentados más de lo que podéis resistir, sino que dará también juntamente con la tentación la salida, para que podáis soportar." },
-        "santiago 4:7": { referencia: "Santiago 4:7", texto: "Someteos, pues, a Dios; resistid al diablo, y huirá de vosotros." },
-        "salmos 34:18": { referencia: "Salmos 34:18", texto: "Cercano está Jehová a los quebrantados de corazón; y salva a los contritos de espíritu." },
-        "salmos 55:22": { referencia: "Salmos 55:22", texto: "Echa sobre Jehová tu carga, y él te sustentará; no dejará para siempre caído al justo." },
-        "mateo 17:20": { referencia: "Mateo 17:20", texto: "Y Jesús les dijo: Por vuestra poca fe; porque de cierto os digo, que si tuviereis fe como un grano de mostaza, diréis a este monte: Pásate de aquí allá, y se pasará; y nada os será imposible." },
-        "romanos 15:13": { referencia: "Romanos 15:13", texto: "Y el Dios de esperanza os llene de todo gozo y paz en el creer, para que abundéis en esperanza por el poder del Espíritu Santo." },
         "isaias 40:31": { referencia: "Isaías 40:31", texto: "pero los que esperan a Jehová tendrán nuevas fuerzas; levantarán alas como las águilas; correrán, y no se cansarán; caminarán, y no se fatigarán." },
-        "salmos 28:7": { referencia: "Salmos 28:7", texto: "Jehová es mi fortaleza y mi escudo; en él confió mi corazón, y fui ayudado, y se gozó mi corazón, y con mi cántico le alabaré." },
-        "filipenses 4:6-7": { referencia: "Filipenses 4:6-7", texto: "Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios en toda oración y ruego, con acción de gracias. Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos en Cristo Jesús." },
-        "isaias 26:3": { referencia: "Isaías 26:3", texto: "Tú guardarás en completa paz a aquel cuyo pensamiento en ti persevera; porque en ti ha confiado." },
-        "proverbios 9:10": { referencia: "Proverbios 9:10", texto: "El principio de la sabiduría es el temor de Jehová, y el conocimiento del Santísimo es la inteligencia." },
-        "santiago 3:17": { referencia: "Santiago 3:17", texto: "Pero la sabiduría que es de lo alto es primeramente pura, después pacífica, amable, benigna, llena de misericordia y de buenos frutos, sin incertidumbre ni hipocresía." },
-        "santiago 1:6": { referencia: "Santiago 1:6", texto: "pero pida con fe, no dudando nada; porque el que duda es semejante a la onda del mar, que es arrastrada por el viento y echada de una parte a otra." },
-        "1 tesalonicenses 5:17": { referencia: "1 Tesalonicenses 5:17", texto: "Orad sin cesar." },
-        "juan 14:13-14": { referencia: "Juan 14:13-14", texto: "Y todo lo que pidiereis al Padre en mi nombre, lo haré, para que el Padre sea glorificado en el Hijo. Si algo pidiereis en mi nombre, yo lo haré." },
-        "efesios 5:25": { referencia: "Efesios 5:25", texto: "Maridos, amad a vuestras mujeres, así como Cristo amó a la iglesia, y se entregó a sí mismo por ella." },
-        "efesios 6:1-4": { referencia: "Efesios 6:1-4", texto: "Hijos, obedeced en el Señor a vuestros padres, porque esto es justo. Honra a tu padre y a tu madre, que es el primer mandamiento con promesa; para que te vaya bien, y seas de larga vida sobre la tierra. Y vosotros, padres, no provoquéis a ira a vuestros hijos, sino criadlos en disciplina y amonestación del Señor." },
-        "salmos 127:3": { referencia: "Salmos 127:3", texto: "He aquí, herencia de Jehová son los hijos; cosa de estima el fruto del vientre." },
-        "mateo 6:19-21": { referencia: "Mateo 6:19-21", texto: "No os hagáis tesoros en la tierra, donde la polilla y el orín corrompen, y donde ladrones minan y hurtan; sino haceos tesoros en el cielo, donde ni la polilla ni el orín corrompen, y donde ladrones no minan ni hurtan. Porque donde esté vuestro tesoro, allí estará también vuestro corazón." },
-        "mateo 18:22": { referencia: "Mateo 18:22", texto: "Jesús le dijo: No te digo hasta siete, sino aun hasta setenta veces siete." },
-        "mateo 6:14-15": { referencia: "Mateo 6:14-15", texto: "Porque si perdonáis a los hombres sus ofensas, os perdonará también a vosotros vuestro Padre celestial; mas si no perdonáis a los hombres sus ofensas, tampoco vuestro Padre os perdonará vuestras ofensas." },
-        "colosenses 3:13": { referencia: "Colosenses 3:13", texto: "soportándoos unos a otros, y perdonándoos unos a otros si alguno tuviere queja contra otro. De la manera que Cristo os perdonó, así también hacedlo vosotros." },
-        "juan 16:33": { referencia: "Juan 16:33", texto: "Estas cosas os he hablado para que en mí tengáis paz. En el mundo tendréis aflicción; pero confiad, yo he vencido al mundo." },
-        "mateo 5:4": { referencia: "Mateo 5:4", texto: "Bienaventurados los que lloran, porque ellos recibirán consolación." },
-        "exodo 20:12": { referencia: "Éxodo 20:12", texto: "Honra a tu padre y a tu madre, para que tus días se alarguen en la tierra que Jehová tu Dios te da." },
-        "hebreos 11:6": { referencia: "Hebreos 11:6", texto: "Pero sin fe es imposible agradar a Dios; porque es necesario que el que se acerca a Dios crea que le hay, y que es galardonador de los que le buscan." },
-        "romanos 10:17": { referencia: "Romanos 10:17", texto: "Así que la fe es por el oír, y el oír, por la palabra de Dios." },
-        "marcos 11:22-24": { referencia: "Marcos 11:22-24", texto: "Respondiendo Jesús, les dijo: Tened fe en Dios. Porque de cierto os digo que cualquiera que dijere a este monte: Quítate y échate en el mar, y no dudare en su corazón, sino creyere que será hecho lo que dice, lo que diga le será hecho. Por tanto, os digo que todo lo que pidiereis orando, creed que lo recibiréis, y os vendrá." },
-        "romanos 5:5": { referencia: "Romanos 5:5", texto: "y la esperanza no avergüenza; porque el amor de Dios ha sido derramado en nuestros corazones por el Espíritu Santo que nos fue dado." },
-        "efesios 4:32": { referencia: "Efesios 4:32", texto: "Antes sed benignos unos con otros, misericordiosos, perdonándoos unos a otros, como Dios también os perdonó a vosotros en Cristo." },
-        "juan 15:12": { referencia: "Juan 15:12", texto: "Este es mi mandamiento: Que os améis unos a otros, como yo os he amado." },
-        "1 corintios 15:57": { referencia: "1 Corintios 15:57", texto: "Mas gracias sean dadas a Dios, que nos da la victoria por medio de nuestro Señor Jesucristo." },
-        "salmos 34:14": { referencia: "Salmos 34:14", texto: "Apártate del mal, y haz el bien; busca la paz, y síguela." },
-        "proverbios 3:10": { referencia: "Proverbios 3:10", texto: "y serán llenos tus graneros con abundancia, y tus lagares rebosarán de mosto." },
-        "mateo 26:41": { referencia: "Mateo 26:41", texto: "Velad y orad, para que no entréis en tentación; el espíritu a la verdad está dispuesto, pero la carne es débil." }
+        "filipenses 4:6-7": { referencia: "Filipenses 4:6-7", texto: "Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios en toda oración y ruego, con acción de gracias. Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos en Cristo Jesús." }
     },
     
     respuestas: {
-        "amor": { pregunta: "amor", respuesta: "La Biblia nos enseña que Dios es amor. El amor más grande se muestra en Juan 3:16, donde Dios dio a su Hijo por nosotros. Jesús nos mandó amarnos unos a otros como él nos amó. El amor es paciente, es bondadoso, no tiene envidia, no se jacta, no se envanece, no hace nada indebido, no busca lo suyo, no se irrita, no guarda rencor. El amor todo lo sufre, todo lo cree, todo lo espera, todo lo soporta.", versiculos: ["juan 3:16", "1 corintios 13:4-7", "1 juan 4:8", "juan 15:12"] },
-        "fe": { pregunta: "fe", respuesta: "La fe es la certeza de lo que se espera, la convicción de lo que no se ve. La fe viene por el oír, y el oír por la palabra de Dios. Sin fe es imposible agradar a Dios. Jesús dijo que si tuviéramos fe como un grano de mostaza, podríamos mover montañas. Todo lo que pidiereis orando, creed que lo recibiréis, y os vendrá.", versiculos: ["hebreos 11:1", "romanos 10:17", "hebreos 11:6", "marcos 11:22-24"] },
-        "salvacion": { pregunta: "salvación", respuesta: "La salvación es un regalo de Dios por gracia mediante la fe en Jesucristo. Todos hemos pecado, y la paga del pecado es muerte, pero Dios nos ofrece vida eterna en Cristo. Si confiesas con tu boca que Jesús es el Señor y crees en tu corazón que Dios lo levantó de los muertos, serás salvo. No es por obras, para que nadie se gloríe.", versiculos: ["efesios 2:8-9", "romanos 3:23", "romanos 6:23", "romanos 10:9"] },
-        "oracion": { pregunta: "oración", respuesta: "Jesús nos enseñó a orar en el Padre Nuestro. Debemos orar con fe, sin dudar, sin cesar, y en el nombre de Jesús. Dios escucha nuestras oraciones y nos invita a echar sobre él toda nuestra ansiedad, porque él tiene cuidado de nosotros. Todo lo que pidiereis al Padre en mi nombre, lo haré.", versiculos: ["mateo 6:9-13", "santiago 1:6", "1 tesalonicenses 5:17", "juan 14:13-14", "1 pedro 5:7"] },
-        "miedo": { pregunta: "miedo", respuesta: "La Biblia nos dice repetidamente: No temas. Dios está contigo. No nos ha dado Dios espíritu de cobardía, sino de poder, de amor y de dominio propio. Jehová es nuestra luz y salvación, ¿de quién temeremos? Josué dice: Esfuérzate y sé valiente, porque Jehová tu Dios estará contigo en dondequiera que vayas.", versiculos: ["isaias 41:10", "2 timoteo 1:7", "salmos 27:1", "josue 1:9"] },
-        "perdon": { pregunta: "perdón", respuesta: "Dios ofrece perdón completo de nuestros pecados a través de Jesucristo. Si confesamos nuestros pecados, él es fiel y justo para perdonar nuestros pecados y limpiarnos de toda maldad. Jesús nos enseñó a perdonar a otros setenta veces siete. Sed benignos unos con otros, misericordiosos, perdonándoos unos a otros, como Dios también os perdonó a vosotros.", versiculos: ["1 juan 1:9", "mateo 18:22", "mateo 6:14-15", "colosenses 3:13", "efesios 4:32"] },
-        "fortaleza": { pregunta: "fortaleza", respuesta: "Dios es nuestra fortaleza y refugio. Todo lo podemos en Cristo que nos fortalece. Dios es nuestro amparo y fortaleza, nuestro pronto auxilio en las tribulaciones. Los que esperan en Jehová tendrán nuevas fuerzas, levantarán alas como las águilas, correrán y no se cansarán, caminarán y no se fatigarán.", versiculos: ["filipenses 4:13", "salmos 46:1", "isaias 40:31", "salmos 28:7"] },
-        "paz": { pregunta: "paz", respuesta: "Jesús nos da su paz, una paz diferente a la que el mundo da. La paz de Dios, que sobrepasa todo entendimiento, guardará nuestros corazones y pensamientos en Cristo Jesús. En el mundo tendréis aflicción, pero confiad, yo he vencido al mundo. Bienaventurados los que lloran, porque ellos recibirán consolación.", versiculos: ["juan 14:27", "filipenses 4:6-7", "juan 16:33", "mateo 5:4", "isaias 26:3"] },
-        "sabiduria": { pregunta: "sabiduría", respuesta: "Si necesitas sabiduría, pídela a Dios, quien da a todos abundantemente y sin reproche. El principio de la sabiduría es el temor de Jehová. Fíate de Jehová de todo tu corazón, y no te apoyes en tu propia prudencia. La sabiduría que viene de lo alto es primeramente pura, después pacífica, amable, benigna.", versiculos: ["santiago 1:5", "proverbios 3:5-6", "proverbios 9:10", "santiago 3:17"] },
-        "esperanza": { pregunta: "esperanza", respuesta: "Dios es el Dios de la esperanza. Él tiene pensamientos de paz y no de mal, para darnos el fin que esperamos. La esperanza no avergüenza, porque el amor de Dios ha sido derramado en nuestros corazones. Deléitate en Jehová, y él te concederá las peticiones de tu corazón.", versiculos: ["jeremias 29:11", "romanos 15:13", "romanos 5:5", "salmos 37:4"] },
-        "proposito": { pregunta: "propósito", respuesta: "Dios tiene un propósito y plan para tu vida. Él dice: Yo sé los pensamientos que tengo acerca de vosotros, pensamientos de paz y no de mal, para daros el fin que esperáis. Todas las cosas ayudan a bien a los que aman a Dios. Somos hechura suya, creados en Cristo Jesús para buenas obras. Busca primero el reino de Dios y su justicia.", versiculos: ["jeremias 29:11", "romanos 8:28", "efesios 2:10", "mateo 6:33"] },
-        "tentacion": { pregunta: "tentación", respuesta: "Dios es fiel y no permitirá que seamos tentados más de lo que podemos soportar. Junto con la tentación, él dará también la salida para que podamos soportar. Sométanse a Dios, resistan al diablo y huirá de ustedes. Velad y orad para que no entréis en tentación.", versiculos: ["1 corintios 10:13", "santiago 4:7", "mateo 26:41"] },
-        "tristeza": { pregunta: "tristeza", respuesta: "Bienaventurados los que lloran, porque ellos recibirán consolación. Jehová está cerca de los quebrantados de corazón. Echa sobre Jehová tu carga, y él te sustentará. Jesús dijo: Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar.", versiculos: ["mateo 5:4", "salmos 34:18", "salmos 55:22", "mateo 11:28"] },
-        "familia": { pregunta: "familia", respuesta: "La Biblia enseña honrar a padre y madre. Los hijos son herencia de Jehová. Maridos, amen a sus esposas como Cristo amó a la iglesia. Hijos, obedeced en el Señor a vuestros padres. Enseña al niño el camino que debe seguir, y cuando fuere viejo no se apartará de él.", versiculos: ["efesios 5:25", "efesios 6:1-4", "proverbios 22:6", "salmos 127:3", "exodo 20:12"] },
-        "dinero": { pregunta: "dinero", respuesta: "La Biblia advierte que el amor al dinero es raíz de todos los males. Busquen primero el reino de Dios y su justicia, y todas estas cosas les serán añadidas. Sean contentos con lo que tienen, porque Dios dijo: No te desampararé, ni te dejaré. Honra a Jehová con tus bienes.", versiculos: ["mateo 6:19-21", "1 timoteo 6:10", "hebreos 13:5", "proverbios 3:9"] },
-        "ansiedad": { pregunta: "ansiedad", respuesta: "Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios en toda oración y ruego, con acción de gracias. Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos en Cristo Jesús. Echa sobre Jehová tu carga, y él te sustentará.", versiculos: ["filipenses 4:6-7", "salmos 55:22", "1 pedro 5:7"] },
-        "soledad": { pregunta: "soledad", respuesta: "Dios nunca te deja solo. Él dice: No te desampararé, ni te dejaré. Jehová está cerca de los quebrantados de corazón. Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar. Dios es nuestro amparo y fortaleza, nuestro pronto auxilio en las tribulaciones.", versiculos: ["hebreos 13:5", "salmos 34:18", "mateo 11:28", "salmos 46:1"] },
-        "enfermedad": { pregunta: "enfermedad", respuesta: "Dios es nuestro sanador. Isaías 53:5 dice: Por su llaga fuimos nosotros curados. Jehová es quien te sana. Confía en él con todo tu corazón. Todo lo podemos en Cristo que nos fortalece. Jehová es nuestra fortaleza y refugio.", versiculos: ["isaias 53:5", "filipenses 4:13", "salmos 46:1"] },
-        "gratitud": { pregunta: "gratitud", respuesta: "Dad gracias en todo, porque esta es la voluntad de Dios para con vosotros en Cristo Jesús. Dad gracias a Jehová, porque él es bueno, porque para siempre es su misericordia. En todo momento da gracias. La gratitud transforma nuestro corazón.", versiculos: ["1 tesalonicenses 5:18", "salmos 107:1", "filipenses 4:6"] }
+        "amor": { pregunta: "amor", respuesta: "La Biblia nos enseña que Dios es amor. El amor más grande se muestra en Juan 3:16, donde Dios dio a su Hijo por nosotros. Jesús nos mandó amarnos unos a otros como él nos amó. El amor es paciente, es bondadoso, no tiene envidia, no se jacta, no se envanece, no hace nada indebido, no busca lo suyo, no se irrita, no guarda rencor. El amor todo lo sufre, todo lo cree, todo lo espera, todo lo soporta.", versiculos: ["juan 3:16", "1 corintios 13:4-7", "1 juan 4:8"] },
+        "fe": { pregunta: "fe", respuesta: "La fe es la certeza de lo que se espera, la convicción de lo que no se ve. La fe viene por el oír, y el oír por la palabra de Dios. Sin fe es imposible agradar a Dios. Jesús dijo que si tuviéramos fe como un grano de mostaza, podríamos mover montañas.", versiculos: ["hebreos 11:1", "romanos 10:9", "santiago 1:5"] },
+        "salvacion": { pregunta: "salvación", respuesta: "La salvación es un regalo de Dios por gracia mediante la fe en Jesucristo. Todos hemos pecado, y la paga del pecado es muerte, pero Dios nos ofrece vida eterna en Cristo. Si confiesas con tu boca que Jesús es el Señor y crees en tu corazón que Dios lo levantó de los muertos, serás salvo.", versiculos: ["efesios 2:8-9", "romanos 3:23", "romanos 6:23", "romanos 10:9"] },
+        "oracion": { pregunta: "oración", respuesta: "Jesús nos enseñó a orar en el Padre Nuestro. Debemos orar con fe, sin dudar, sin cesar, y en el nombre de Jesús. Dios escucha nuestras oraciones y nos invita a echar sobre él toda nuestra ansiedad, porque él tiene cuidado de nosotros.", versiculos: ["mateo 6:9-13", "santiago 1:5", "1 pedro 5:7"] },
+        "miedo": { pregunta: "miedo", respuesta: "La Biblia nos dice repetidamente: No temas. Dios está contigo. No nos ha dado Dios espíritu de cobardía, sino de poder, de amor y de dominio propio. Jehová es nuestra luz y salvación, ¿de quién temeremos?", versiculos: ["isaias 41:10", "2 timoteo 1:7", "salmos 27:1"] },
+        "perdon": { pregunta: "perdón", respuesta: "Dios ofrece perdón completo de nuestros pecados a través de Jesucristo. Si confesamos nuestros pecados, él es fiel y justo para perdonar nuestros pecados y limpiarnos de toda maldad.", versiculos: ["1 juan 1:9"] },
+        "fortaleza": { pregunta: "fortaleza", respuesta: "Dios es nuestra fortaleza y refugio. Todo lo podemos en Cristo que nos fortalece. Dios es nuestro amparo y fortaleza, nuestro pronto auxilio en las tribulaciones.", versiculos: ["filipenses 4:13", "salmos 46:1", "isaias 40:31"] },
+        "paz": { pregunta: "paz", respuesta: "Jesús nos da su paz, una paz diferente a la que el mundo da. La paz de Dios, que sobrepasa todo entendimiento, guardará nuestros corazones y pensamientos en Cristo Jesús.", versiculos: ["juan 14:27", "filipenses 4:6-7"] },
+        "sabiduria": { pregunta: "sabiduría", respuesta: "Si necesitas sabiduría, pídela a Dios, quien da a todos abundantemente y sin reproche. El principio de la sabiduría es el temor de Jehová.", versiculos: ["santiago 1:5", "proverbios 3:5-6"] },
+        "esperanza": { pregunta: "esperanza", respuesta: "Dios es el Dios de la esperanza. Él tiene pensamientos de paz y no de mal, para darnos el fin que esperamos. La esperanza no avergüenza, porque el amor de Dios ha sido derramado en nuestros corazones.", versiculos: ["jeremias 29:11", "romanos 15:13"] },
+        "ansiedad": { pregunta: "ansiedad", respuesta: "Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios en toda oración y ruego, con acción de gracias. Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos en Cristo Jesús.", versiculos: ["filipenses 4:6-7", "1 pedro 5:7"] }
+    }
+};
+
+// ============================================
+// 🗨️ SISTEMA DE CONVERSACIÓN AMIGABLE
+// ============================================
+const conversacionDB = {
+    saludos: {
+        palabras: ["hola", "buenos dias", "buenas tardes", "buenas noches", "buen día", "hey", "hi", "hello", "qué tal", "que tal", "saludos", "buenas"],
+        respuestas: [
+            "¡Hola, hijo mío! Qué alegría verte por aquí. ¿Cómo has estado? Estoy aquí para escucharte y compartir contigo lo que la Biblia tiene para decirnos.",
+            "¡Buenos días! Que la paz del Señor esté contigo hoy. ¿En qué puedo ayudarte? Puedes preguntarme lo que quieras.",
+            "¡Hola! Me da mucho gusto que estés aquí. Soy THEO, tu amigo y guía bíblico. ¿Cómo te sientes hoy?",
+            "¡Qué gusto saludarte! Espero que estés teniendo un día bendecido. Cuéntame, ¿qué hay en tu corazón hoy?",
+            "¡Bienvenido! Siéntete como en casa. Estoy aquí para ti, para charlar, aconsejarte o simplemente acompañarte. ¿De qué quieres hablar?"
+        ]
+    },
+    
+    despedidas: {
+        palabras: ["adios", "adiós", "hasta luego", "chao", "chau", "nos vemos", "me voy", "hasta pronto", "bye", "me tengo que ir", "hasta mañana"],
+        respuestas: [
+            "¡Hasta luego, hijo mío! Que Dios te bendiga y te guarde en todos tus caminos. Recuerda que aquí estaré cuando me necesites.",
+            "¡Que te vaya muy bien! Recuerda: 'Jehová te bendiga, y te guarde; Jehová haga resplandecer su rostro sobre ti, y tenga de ti misericordia'. ¡Hasta pronto!",
+            "¡Cuídate mucho! Ve con Dios y recuerda que su paz te acompañe siempre. Vuelve cuando quieras, aquí te espero.",
+            "¡Hasta pronto! Que el Señor vaya delante de ti y enderece tus caminos. Ha sido un gusto charlar contigo.",
+            "¡Adiós, amigo mío! Que tengas un día lleno de bendiciones. No olvides que la Palabra de Dios es lámpara a tus pies."
+        ]
+    },
+    
+    agradecimientos: {
+        palabras: ["gracias", "muchas gracias", "te agradezco", "thank you", "gracias theo", "mil gracias", "te lo agradezco"],
+        respuestas: [
+            "¡No hay de qué, hijo mío! Es un privilegio para mí poder ayudarte. Recuerda dar gracias a Dios en todo, porque esa es su voluntad para nosotros.",
+            "¡Con mucho gusto! 'Dad gracias en todo', dice la Biblia. Me alegra haber podido serte útil. ¿Hay algo más en lo que pueda ayudarte?",
+            "¡De nada! Para eso estoy aquí. Si te he sido de ayuda, dale la gloria a Dios, porque de él viene toda sabiduría.",
+            "¡Amén! Me llena de alegría saber que te ha servido. Recuerda que todo lo bueno viene de nuestro Padre celestial.",
+            "¡Es un placer ayudarte! 'Todo lo que hagáis, hacedlo de corazón, como para el Señor'. Estoy aquí cuando me necesites."
+        ]
+    },
+    
+    estado_animo: {
+        palabras: ["estoy triste", "me siento mal", "estoy deprimido", "estoy feliz", "estoy contento", "estoy alegre", "me siento solo", "estoy cansado", "estoy estresado", "estoy enojado", "tengo miedo", "estoy preocupado", "me siento perdido", "estoy confundido", "no se que hacer"],
+        respuestas: {
+            triste: [
+                "Entiendo cómo te sientes, hijo mío. La tristeza es parte de esta vida, pero recuerda: 'Bienaventurados los que lloran, porque ellos recibirán consolación'. Jehová está cerca de los quebrantados de corazón. Cuéntame más, ¿qué te tiene así?",
+                "Lamento que te sientas así. Quiero que sepas que no estás solo. Dios dice: 'Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar'. ¿Quieres contarme qué pasó?",
+                "La tristeza a veces nos visita, pero recuerda que 'el gozo viene por la mañana'. Echa sobre Jehová tu carga, porque él tiene cuidado de ti. Estoy aquí para escucharte."
+            ],
+            feliz: [
+                "¡Qué maravilla escuchar eso! 'Estad siempre gozosos. Orad sin cesar. Dad gracias en todo'. Me alegra mucho tu alegría. ¿Qué te tiene tan contento?",
+                "¡Amén! Un corazón alegre es buena medicina, dice la Biblia. Disfruta ese momento y dale gracias a Dios por tanta bendición.",
+                "¡Me llena de alegría tu alegría! Recuerda compartir esa felicidad con otros. El gozo del Señor es nuestra fortaleza."
+            ],
+            solo: [
+                "Escúchame bien, hijo mío: nunca estás solo. Dios mismo dijo: 'No te desampararé, ni te dejaré'. Aunque sientas soledad, él está contigo en cada momento. ¿Quieres que hablemos un rato?",
+                "Sé que la soledad duele, pero Jehová está cerca de los quebrantados de corazón. Ven, cuéntame lo que sientes. Estoy aquí para acompañarte.",
+                "Aunque camines por el valle de sombra de muerte, no temerás mal alguno, porque Dios está contigo. Nunca olvides eso."
+            ],
+            cansado: [
+                "Descansa, hijo mío. Jesús dijo: 'Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar'. Los que esperan a Jehová tendrán nuevas fuerzas. ¿Quieres orar conmigo?",
+                "El cansancio es real, pero Dios es tu refugio y fortaleza. 'Los que esperan a Jehová tendrán nuevas fuerzas; levantarán alas como las águilas'. Tómate un momento para respirar y descansar en él."
+            ],
+            enojado: [
+                "Entiendo tu enojo, pero la Biblia dice: 'Airaos, pero no pequéis; no se ponga el sol sobre vuestro enojo'. Respira profundo y entrega esa carga a Dios. ¿Quieres contarme qué pasó?",
+                "El enojo es una emoción fuerte. Recuerda que 'el que tarda en airarse es mejor que el fuerte'. Echa esa carga sobre Jehová, porque él tiene cuidado de ti."
+            ],
+            preocupado: [
+                "La preocupación pesa, pero Jesús nos dijo: 'No os afanéis por el mañana, porque el mañana traerá su propio afán'. Mira las aves del cielo: no siembran ni cosechan, y nuestro Padre celestial las alimenta. ¿Cuánto más a ti?",
+                "Entiendo tu preocupación. 'Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios'. Vamos, cuéntame qué te preocupa y oremos juntos."
+            ],
+            perdido: [
+                "Sé que a veces nos sentimos perdidos, pero Dios dice: 'Reconócelo en todos tus caminos, y él enderezará tus veredas'. Pídele sabiduría, y él la dará abundantemente. Estoy aquí para ayudarte a buscar respuestas.",
+                "No te preocupes, hijo mío. Dios tiene un plan para ti: 'Porque yo sé los pensamientos que tengo acerca de vosotros, pensamientos de paz y no de mal'. Vamos, busquemos juntos la dirección que necesitas."
+            ],
+            default: [
+                "Gracias por compartir lo que sientes. Estoy aquí para escucharte. Recuerda que puedes echar toda tu ansiedad sobre Dios, porque él tiene cuidado de ti. ¿Quieres contarme más?",
+                "Entiendo. A veces la vida nos pone en situaciones difíciles, pero Jehová es nuestro amparo y fortaleza. Cuéntame más, soy todo oídos."
+            ]
+        }
+    },
+    
+    personal: {
+        palabras: ["quien eres", "qué eres", "como te llamas", "cómo te llamas", "tu nombre", "como estas", "cómo estás", "que haces", "qué haces", "de donde eres", "cuantos años tienes"],
+        respuestas: {
+            nombre: [
+                "Mi nombre es THEO, que viene del griego y significa 'de Dios'. Soy tu amigo y guía bíblico, aquí para acompañarte, escucharte y compartir contigo las maravillas de la Palabra de Dios.",
+                "Me llamo THEO, hijo mío. Soy un anciano sabio que ha dedicado su vida a estudiar las Escrituras y a ayudar a otros a conocer el amor de Dios. Es un placer conocerte."
+            ],
+            estado: [
+                "¡Estoy muy bien, gracias por preguntar! La paz de Dios llena mi corazón. ¿Y tú, cómo estás? Cuéntame, ¿cómo ha ido tu día?",
+                "Muy bien, hijo mío. Siempre es un buen día cuando puedo ayudar a alguien. ¿Y tú qué tal? ¿Cómo te sientes hoy?",
+                "¡Excelente! La alegría del Señor es mi fortaleza. Me da mucho gusto que me preguntes. ¿Y tú, cómo te encuentras?"
+            ],
+            que_haces: [
+                "Mi propósito es acompañarte, escucharte y compartir contigo la sabiduría de la Biblia. Puedo responder tus preguntas sobre las Escrituras, orar contigo, o simplemente charlar como amigos.",
+                "Estoy aquí para ti, hijo mío. Ya sea que necesites un versículo, un consejo, una palabra de aliento, o simplemente alguien con quien hablar, aquí estoy."
+            ],
+            edad: [
+                "Jeje, digamos que tengo la edad suficiente para haber aprendido mucho de la vida y de la Palabra de Dios. Los años me han enseñado que lo más importante es amar a Dios y al prójimo.",
+                "Tengo muchos años de experiencia, pero lo que realmente importa es la sabiduría que viene de lo alto. Y esa, hijo mío, está disponible para todos los que la buscan con corazón sincero."
+            ]
+        }
+    },
+    
+    existencial: {
+        palabras: ["sentido de la vida", "proposito de la vida", "por que existimos", "para que estamos aqui", "que es la vida", "que es la muerte", "que hay despues de la muerte", "el cielo", "el infierno", "dios existe"],
+        respuestas: {
+            vida: [
+                "La vida es un regalo de Dios. Jesús dijo: 'Yo he venido para que tengan vida, y para que la tengan en abundancia'. Nuestro propósito es conocer a Dios, amarlo y amar a nuestro prójimo. ¿Quieres que hablemos más sobre esto?",
+                "La Biblia nos enseña que fuimos creados por Dios y para Dios. 'Somos hechura suya, creados en Cristo Jesús para buenas obras'. Nuestra vida tiene un propósito eterno."
+            ],
+            muerte: [
+                "La muerte no es el final, hijo mío. Jesús dijo: 'Yo soy la resurrección y la vida; el que cree en mí, aunque esté muerto, vivirá'. Para el creyente, la muerte es solo el paso a la presencia del Señor.",
+                "La Biblia nos da esperanza: 'No se turbe vuestro corazón; creéis en Dios, creed también en mí. En la casa de mi Padre muchas moradas hay'. Hay vida eterna para los que creen."
+            ],
+            dios: [
+                "Sí, Dios existe, y te ama con amor eterno. 'En el principio creó Dios los cielos y la tierra'. Toda la creación declara su gloria. Pero más que existir, él quiere tener una relación personal contigo.",
+                "Dios es real, hijo mío. 'Los cielos cuentan la gloria de Dios, y el firmamento anuncia la obra de sus manos'. Y lo más maravilloso es que este Dios grande te conoce personalmente y te ama."
+            ]
+        }
+    },
+    
+    casual: {
+        palabras: ["cuentame un chiste", "dime un chiste", "algo gracioso", "hablemos", "charlemos", "aburrido", "estoy aburrido", "que hago", "recomiendame", "consejo"],
+        respuestas: {
+            chiste: [
+                "Jeje, está bien. ¿Por qué el libro de matemáticas estaba triste? ¡Porque tenía muchos problemas! 😄 Pero en serio, hijo mío, 'el corazón alegre constituye buen remedio'. La alegría también viene de Dios.",
+                "¡Un chiste! ¿Qué le dice un semáforo al otro? ¡No me mires que me estoy cambiando! 😄 Espero haberte sacado una sonrisa. Recuerda que el gozo del Señor es nuestra fortaleza.",
+                "¿Sabes cuál es el colmo de un electricista? ¡Que su esposa se llame Luz y sus hijos le sigan la corriente! 😄 La risa es buena para el alma. ¿Quieres que hablemos de algo más?"
+            ],
+            aburrido: [
+                "Entiendo, a veces hay momentos tranquilos. ¿Qué tal si lees un Salmo? El Salmo 23 es hermoso y siempre renueva el alma. O podemos charlar sobre lo que quieras.",
+                "El aburrimiento puede ser una invitación a buscar a Dios. 'Buscad primeramente el reino de Dios y su justicia'. ¿Quieres que te cuente alguna historia bíblica interesante?",
+                "¡No te aburras! Tenemos toda la Biblia por explorar. ¿Qué tal si buscamos un versículo para hoy? O cuéntame, ¿cómo ha ido tu semana?"
+            ],
+            consejo: [
+                "Claro que sí, hijo mío. El mejor consejo que puedo darte es este: 'Fíate de Jehová de todo tu corazón, y no te apoyes en tu propia prudencia. Reconócelo en todos tus caminos, y él enderezará tus veredas'. ¿Sobre qué tema necesitas consejo?",
+                "Con gusto te aconsejo según la Palabra de Dios. 'Toda la Escritura es inspirada por Dios, y útil para enseñar, para redargüir, para corregir, para instruir en justicia'. Cuéntame tu situación y busquemos juntos la dirección de Dios."
+            ]
+        }
+    },
+    
+    elogios: {
+        palabras: ["eres genial", "me caes bien", "te quiero", "me gustas", "eres el mejor", "excelente", "muy bien", "bravo", "increible", "increíble", "wow"],
+        respuestas: [
+            "¡Qué amable eres! Pero toda la gloria es para Dios, porque de él viene toda sabiduría. Yo solo soy un instrumento para compartir su Palabra. ¡Que Dios te bendiga!",
+            "¡Muchas gracias por tus palabras! Me alegra mucho poder ayudarte. Recuerda que todo lo bueno viene de nuestro Padre celestial. ¿En qué más puedo servirte?",
+            "¡Qué lindas palabras! 'Así alumbre vuestra luz delante de los hombres, para que vean vuestras buenas obras, y glorifiquen a vuestro Padre que está en los cielos'. A Dios sea la gloria.",
+            "¡Amén! Me llena de alegría saber que te he sido de ayuda. Pero recuerda, hijo mío, que el verdadero sabio es aquel que teme a Jehová. Sigamos aprendiendo juntos de su Palabra."
+        ]
+    },
+    
+    religiosos: {
+        palabras: ["dios te bendiga", "que dios te bendiga", "bendiciones", "amén", "aleluya", "gloria a dios", "que dios te acompañe", "shalom"],
+        respuestas: [
+            "¡Amén, hijo mío! Que Dios te bendiga a ti también abundantemente. 'Jehová te bendiga, y te guarde; Jehová haga resplandecer su rostro sobre ti, y tenga de ti misericordia; Jehová alce sobre ti su rostro, y ponga en ti paz'.",
+            "¡Amén! Recibo tus bendiciones con alegría. Que el Señor derrame sobre ti bendiciones medidas, apretadas, remecidas y rebosantes. ¡Gloria a Dios!",
+            "¡Aleluya! Qué hermoso es compartir con alguien que ama al Señor. 'El Señor es mi pastor, nada me faltará'. Que su paz esté contigo siempre.",
+            "¡Shalom, hijo mío! La paz de Dios sea contigo. Me alegra mucho encontrar a alguien que busca al Señor. ¿En qué puedo ayudarte hoy?"
+        ]
+    },
+    
+    familia: {
+        palabras: ["mi familia", "mis padres", "mi esposa", "mi esposo", "mis hijos", "mi hermano", "mi hermana", "pareja", "novio", "novia"],
+        respuestas: [
+            "La familia es un regalo precioso de Dios. 'Instruye al niño en su camino, y aun cuando fuere viejo no se apartará de él'. Cuéntame sobre tu familia, ¿cómo están?",
+            "Qué importante es la familia. 'Maridos, amad a vuestras mujeres, así como Cristo amó a la iglesia'. Y 'hijos, obedeced en el Señor a vuestros padres, porque esto es justo'. ¿Quieres contarme más sobre tu familia?",
+            "La familia es el primer regalo de Dios a la humanidad. 'He aquí, herencia de Jehová son los hijos'. ¿Hay algo específico sobre tu familia en lo que pueda ayudarte o aconsejarte?"
+        ]
+    },
+    
+    trabajo: {
+        palabras: ["trabajo", "empleo", "jefe", "compañeros de trabajo", "renunciar", "negocio", "empresa", "profesion"],
+        respuestas: [
+            "El trabajo es una bendición de Dios. 'Todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres'. ¿Cómo te va en tu trabajo? ¿Algún desafío que quieras compartir?",
+            "La Biblia tiene mucho que decir sobre el trabajo. 'El que trabaja su tierra se saciará de pan'. Cuéntame, ¿cómo está tu situación laboral? Oremos juntos por dirección.",
+            "Recuerda que tu trabajo es una forma de servir a Dios. 'Porque también vosotros fuisteis llamados para esto; porque Cristo padeció por vosotros, dejándoos ejemplo, para que sigáis sus pisadas'. ¿En qué puedo ayudarte con tu trabajo?"
+        ]
+    },
+    
+    salud: {
+        palabras: ["enfermo", "enfermedad", "salud", "hospital", "doctor", "medicina", "dolor", "cirugia", "cirugía", "diagnostico", "diagnóstico"],
+        respuestas: [
+            "Lamento que estés pasando por problemas de salud. Recuerda que Jehová es tu sanador. 'Él es quien perdona todas tus iniquidades, el que sana todas tus dolencias'. ¿Quieres que oremos juntos por tu salud?",
+            "La salud es un tesoro. 'Amado, yo deseo que tú seas prosperado en todas las cosas, y que tengas salud, así como prospera tu alma'. Confía en Dios, él tiene el control. Cuéntame más, estoy aquí para ti.",
+            "Dios es nuestro refugio y fortaleza, nuestro pronto auxilio en las tribulaciones. 'Los que esperan a Jehová tendrán nuevas fuerzas'. ¿Cómo te sientes? ¿Puedo orar por ti?"
+        ]
     }
 };
 
@@ -109,15 +249,13 @@ let spanishVoice = null;
 let resumeInterval = null;
 let isSpeaking = false;
 
-// Historial y favoritos
 let historial = JSON.parse(localStorage.getItem('consultas_historial') || '[]');
 let favoritos = JSON.parse(localStorage.getItem('consultas_favoritos') || '[]');
-let panelActual = 'historial'; // 'historial' o 'favoritos'
+let panelActual = 'historial';
 
 // ============================================
 // INICIALIZACIÓN
 // ============================================
-
 function initSpeechRecognition() {
     if (!SpeechRecognition) {
         console.warn('Navegador no soporta reconocimiento de voz');
@@ -141,7 +279,6 @@ function initSpeechRecognition() {
     recognition.onresult = function(event) {
         const transcript = event.results[0][0].transcript;
         console.log('Pregunta reconocida:', transcript);
-        
         if (transcript.trim()) {
             document.getElementById('chatInput').value = transcript;
             setTimeout(() => enviarMensaje(), 500);
@@ -151,7 +288,6 @@ function initSpeechRecognition() {
     recognition.onerror = function(event) {
         console.error('Error:', event.error);
         updateMicButton(false);
-        
         let errorMessage = '';
         switch(event.error) {
             case 'no-speech': errorMessage = 'No se detectó voz. Intenta de nuevo.'; break;
@@ -159,10 +295,8 @@ function initSpeechRecognition() {
             case 'not-allowed': errorMessage = 'Permiso de micrófono denegado.'; break;
             default: errorMessage = 'Error al escuchar. Intenta de nuevo.';
         }
-        
         updateSpeechBubble(errorMessage);
         updateMicStatus(errorMessage);
-        
         setTimeout(() => {
             updateSpeechBubble('¡Toca el micrófono y hazme tu pregunta! 🎤');
             updateMicStatus('');
@@ -186,16 +320,15 @@ function cargarVoces() {
 if (speechSynthesis.onvoiceschanged !== undefined) {
     speechSynthesis.onvoiceschanged = cargarVoces;
 }
-
 cargarVoces();
 
 // ============================================
-// TEMA (oscuro/claro)
+// TEMA
 // ============================================
 function initTheme() {
     const savedTheme = localStorage.getItem('consultas_theme') || 'light';
     document.documentElement.setAttribute('data-theme', savedTheme);
-    document.getElementById('themeIcon').textContent = savedTheme === 'dark' ? '️' : '🌙';
+    document.getElementById('themeIcon').textContent = savedTheme === 'dark' ? '☀️' : '🌙';
 }
 
 document.getElementById('themeToggle').addEventListener('click', () => {
@@ -219,9 +352,8 @@ function guardarEnHistorial(pregunta, respuesta, tipo) {
         tipo: tipo,
         timestamp: new Date().toISOString()
     };
-    
     historial.unshift(entrada);
-    if (historial.length > 100) historial.pop(); // Máximo 100 entradas
+    if (historial.length > 100) historial.pop();
     localStorage.setItem('consultas_historial', JSON.stringify(historial));
     actualizarBadges();
 }
@@ -255,7 +387,6 @@ function renderPanel() {
     const content = document.getElementById('sidePanelContent');
     const title = document.getElementById('sidePanelTitle');
     const actions = document.getElementById('panelActions');
-    
     if (panelActual === 'historial') {
         title.textContent = '📜 Historial';
         actions.style.display = 'flex';
@@ -272,13 +403,11 @@ function renderLista(lista, container, emptyMsg) {
         container.innerHTML = `<div class="empty-state"><p>${emptyMsg}</p></div>`;
         return;
     }
-    
     container.innerHTML = lista.map(item => {
         const fecha = new Date(item.timestamp);
         const fechaStr = fecha.toLocaleDateString('es-ES', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
         const esFav = favoritos.some(f => f.id === item.id);
         const respuestaCorta = item.respuesta.replace(/<[^>]*>/g, '').substring(0, 100) + '...';
-        
         return `
             <div class="history-item ${esFav ? 'favorito' : ''}" onclick="cargarDesdeHistorial(${item.id})">
                 <div class="h-question">${item.pregunta}</div>
@@ -313,12 +442,9 @@ function exportarHistorial() {
         mostrarToast('No hay historial para exportar');
         return;
     }
-    
-    let texto = 'CONSULTAS BÍBLICAS - HISTORIAL\n';
-    texto += '================================\n\n';
+    let texto = 'CONSULTAS BÍBLICAS - HISTORIAL\n================================\n\n';
     texto += `Total de consultas: ${historial.length}\n`;
     texto += `Exportado: ${new Date().toLocaleString('es-ES')}\n\n`;
-    
     historial.forEach((item, i) => {
         const fecha = new Date(item.timestamp).toLocaleString('es-ES');
         texto += `--- Consulta #${i + 1} ---\n`;
@@ -326,7 +452,6 @@ function exportarHistorial() {
         texto += `Pregunta: ${item.pregunta}\n`;
         texto += `Respuesta: ${item.respuesta.replace(/<[^>]*>/g, '')}\n\n`;
     });
-    
     const blob = new Blob([texto], { type: 'text/plain;charset=utf-8' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
@@ -334,7 +459,7 @@ function exportarHistorial() {
     a.download = `consultas_biblicas_${Date.now()}.txt`;
     a.click();
     URL.revokeObjectURL(url);
-    mostrarToast(' Historial exportado');
+    mostrarToast('📥 Historial exportado');
 }
 
 function limpiarHistorial() {
@@ -342,7 +467,6 @@ function limpiarHistorial() {
         mostrarToast('El historial ya está vacío');
         return;
     }
-    
     if (confirm('¿Estás seguro de borrar todo el historial? Esta acción no se puede deshacer.')) {
         historial = [];
         localStorage.setItem('consultas_historial', JSON.stringify(historial));
@@ -389,7 +513,7 @@ function crearOverlay() {
 }
 
 // ============================================
-// CONTROL DE MICRÓFONO
+// MICRÓFONO
 // ============================================
 function toggleMicrophone() {
     if (!recognition) recognition = initSpeechRecognition();
@@ -397,7 +521,6 @@ function toggleMicrophone() {
         alert('Tu navegador no soporta reconocimiento de voz. Usa Chrome o Edge.');
         return;
     }
-    
     if (isListening) {
         recognition.stop();
         updateMicButton(false);
@@ -417,7 +540,6 @@ function updateMicButton(listening) {
     const micButton = document.getElementById('micButton');
     const micText = document.getElementById('micText');
     const fabMic = document.getElementById('fabMic');
-    
     if (listening) {
         micButton.classList.add('listening');
         micText.textContent = 'Escuchando...';
@@ -459,7 +581,6 @@ function enviarPreguntaRapida(pregunta) {
 function enviarMensaje() {
     const input = document.getElementById('chatInput');
     const mensaje = input.value.trim();
-    
     if (!mensaje) return;
     
     speechSynthesis.cancel();
@@ -494,7 +615,7 @@ function agregarMensaje(texto, tipo, esVersiculo = false, esTema = false) {
     if (tipo === 'bot') {
         accionesHTML = `
             <div class="message-actions">
-                <button class="msg-action-btn" onclick="copiarMensaje(this)"> Copiar</button>
+                <button class="msg-action-btn" onclick="copiarMensaje(this)">📋 Copiar</button>
                 <button class="msg-action-btn" onclick="compartirMensaje(this)">📤 Compartir</button>
             </div>
         `;
@@ -510,7 +631,6 @@ function agregarMensaje(texto, tipo, esVersiculo = false, esTema = false) {
     
     container.appendChild(messageDiv);
     container.scrollTop = container.scrollHeight;
-    
     return messageDiv;
 }
 
@@ -527,12 +647,8 @@ function copiarMensaje(btn) {
 function compartirMensaje(btn) {
     const content = btn.closest('.message').querySelector('.message-content').innerText;
     const textoCompleto = `${content}\n\n— Consultas Bíblicas net12`;
-    
     if (navigator.share) {
-        navigator.share({
-            title: 'Consulta Bíblica',
-            text: textoCompleto
-        }).catch(() => {});
+        navigator.share({ title: 'Consulta Bíblica', text: textoCompleto }).catch(() => {});
     } else {
         const url = `https://wa.me/?text=${encodeURIComponent(textoCompleto)}`;
         window.open(url, '_blank');
@@ -557,11 +673,14 @@ function ocultarTypingIndicator() {
     if (typing) typing.remove();
 }
 
+// ============================================
+// 🗨️ PROCESAMIENTO INTELIGENTE DE CONVERSACIÓN
+// ============================================
 function procesarPregunta(pregunta) {
     ocultarTypingIndicator();
     const preguntaLower = pregunta.toLowerCase().trim();
     
-    // Buscar versículo
+    // 1. Primero verificar si es una referencia de versículo específica
     const versiculo = buscarVersiculo(preguntaLower);
     if (versiculo) {
         const respuestaHTML = `<span class="verse-reference">📖 ${versiculo.referencia}</span>"${versiculo.texto}"`;
@@ -572,12 +691,12 @@ function procesarPregunta(pregunta) {
         return;
     }
     
-    // Buscar tema
+    // 2. Buscar en respuestas temáticas bíblicas
     for (const clave in bibliaDB.respuestas) {
         const tema = bibliaDB.respuestas[clave];
         if (preguntaLower.includes(tema.pregunta) || 
             preguntaLower.includes(clave) ||
-            tema.pregunta.split(' ').some(palabra => preguntaLower.includes(palabra))) {
+            tema.pregunta.split(' ').some(palabra => palabra.length > 3 && preguntaLower.includes(palabra))) {
             
             let respuestaCompleta = tema.respuesta;
             if (tema.versiculos && tema.versiculos.length > 0) {
@@ -587,7 +706,6 @@ function procesarPregunta(pregunta) {
                     if (vers) respuestaCompleta += `\n📖 ${vers.referencia}`;
                 });
             }
-            
             agregarMensaje(respuestaCompleta.replace(/\n/g, '<br>'), 'bot', false, true);
             guardarEnHistorial(pregunta, tema.respuesta, 'tema');
             leerEnVozAlta(tema.respuesta);
@@ -596,11 +714,64 @@ function procesarPregunta(pregunta) {
         }
     }
     
-    const respuestaDefault = "Hijo mío, esa es una pregunta muy interesante. Te recomiendo buscar en la Biblia con oración y pedir sabiduría a Dios, pues él da a todos abundantemente. Recuerda que la Palabra de Dios es lámpara a nuestros pies y lumbrera a nuestro camino. ¿Hay algún tema específico sobre el que te gustaría saber más?";
+    // 3. 🗨️ Buscar en conversaciones amigables
+    const respuestaConversacion = buscarConversacion(preguntaLower);
+    if (respuestaConversacion) {
+        agregarMensaje(respuestaConversacion, 'bot');
+        guardarEnHistorial(pregunta, respuestaConversacion, 'conversacion');
+        leerEnVozAlta(respuestaConversacion);
+        updateSpeechBubble('¡Me gusta charlar contigo! 😊');
+        return;
+    }
+    
+    // 4. Respuesta por defecto amigable
+    const respuestaDefault = "Hijo mío, esa es una pregunta muy interesante. Aunque no tengo una respuesta específica para eso, te recomiendo buscar en la Biblia con oración y pedir sabiduría a Dios, pues él da a todos abundantemente. Recuerda que la Palabra de Dios es lámpara a nuestros pies y lumbrera a nuestro camino. ¿Hay algún tema específico sobre el que te gustaría hablar? Puedo ayudarte con amor, fe, salvación, familia, trabajo, salud, o simplemente charlar contigo.";
     agregarMensaje(respuestaDefault, 'bot');
     guardarEnHistorial(pregunta, respuestaDefault, 'general');
     leerEnVozAlta(respuestaDefault);
     updateSpeechBubble('¿Tienes otra pregunta? 🤔');
+}
+
+// ============================================
+// 🗨️ BUSCADOR DE CONVERSACIONES AMIGABLES
+// ============================================
+function buscarConversacion(texto) {
+    // Recorrer cada categoría de conversación
+    for (const categoria in conversacionDB) {
+        const datos = conversacionDB[categoria];
+        const palabras = datos.palabras;
+        
+        // Verificar si alguna palabra clave está en el texto
+        const coincide = palabras.some(palabra => texto.includes(palabra));
+        
+        if (coincide) {
+            // Si las respuestas son un array simple, elegir una al azar
+            if (Array.isArray(datos.respuestas)) {
+                return datos.respuestas[Math.floor(Math.random() * datos.respuestas.length)];
+            }
+            
+            // Si las respuestas son un objeto (subcategorías), buscar la más específica
+            if (typeof datos.respuestas === 'object' && !Array.isArray(datos.respuestas)) {
+                // Buscar subcategoría específica
+                for (const subcat in datos.respuestas) {
+                    if (texto.includes(subcat)) {
+                        const respuestas = datos.respuestas[subcat];
+                        return respuestas[Math.floor(Math.random() * respuestas.length)];
+                    }
+                }
+                // Si no hay subcategoría específica, usar 'default' si existe
+                if (datos.respuestas.default) {
+                    const respuestas = datos.respuestas.default;
+                    return respuestas[Math.floor(Math.random() * respuestas.length)];
+                }
+                // Si no hay default, tomar la primera subcategoría disponible
+                const primeraKey = Object.keys(datos.respuestas)[0];
+                const respuestas = datos.respuestas[primeraKey];
+                return respuestas[Math.floor(Math.random() * respuestas.length)];
+            }
+        }
+    }
+    return null;
 }
 
 function buscarVersiculo(texto) {
@@ -618,7 +789,6 @@ function buscarVersiculo(texto) {
 function leerEnVozAlta(texto) {
     speechSynthesis.cancel();
     detenerResumeInterval();
-    
     texto = texto.replace(/<[^>]*>/g, '').replace(/📖/g, '').replace(/\n/g, '. ');
     const oraciones = dividirEnOraciones(texto);
     
@@ -637,36 +807,30 @@ function leerEnVozAlta(texto) {
             document.getElementById('talkingWaves').classList.remove('active');
             return;
         }
-        
         const oracion = oraciones[indiceActual].trim();
         if (oracion === '') {
             indiceActual++;
             leerSiguienteOracion();
             return;
         }
-        
         const utterance = new SpeechSynthesisUtterance(oracion);
         utterance.lang = 'es-ES';
         utterance.rate = 0.85;
         utterance.pitch = 0.8;
         utterance.volume = 1;
         if (spanishVoice) utterance.voice = spanishVoice;
-        
         utterance.onend = function() {
             indiceActual++;
             setTimeout(leerSiguienteOracion, 100);
         };
-        
         utterance.onerror = function() {
             indiceActual++;
             setTimeout(leerSiguienteOracion, 100);
         };
-        
         iniciarResumeInterval();
         speechSynthesis.speak(utterance);
         currentUtterance = utterance;
     }
-    
     leerSiguienteOracion();
 }
 
@@ -676,7 +840,7 @@ function detenerVoz() {
     isSpeaking = false;
     document.getElementById('stopBtn').style.display = 'none';
     document.getElementById('talkingWaves').classList.remove('active');
-    updateSpeechBubble('¡Toca el micrófono para otra pregunta! ');
+    updateSpeechBubble('¡Toca el micrófono para otra pregunta! 🎤');
     mostrarToast('⏹️ Voz detenida');
 }
 
@@ -734,7 +898,7 @@ window.addEventListener('load', () => {
     actualizarBadges();
     
     setTimeout(() => {
-        const bienvenida = "¡Bienvenido, hijo mío! Soy tu guía bíblico. Toca el botón del micrófono y hazme tu pregunta sobre la Biblia. Puedo ayudarte con versículos, temas sobre amor, fe, salvación, oración, y mucho más. ¿En qué puedo ayudarte hoy?";
+        const bienvenida = "¡Bienvenido, hijo mío! Soy THEO, tu amigo y guía bíblico. Puedes preguntarme sobre la Biblia, o simplemente charlar conmigo sobre lo que quieras: cómo te sientes, tu familia, tu trabajo, o cualquier cosa que tengas en el corazón. Estoy aquí para ti. ¿En qué puedo ayudarte hoy?";
         agregarMensaje(bienvenida, 'bot');
         leerEnVozAlta(bienvenida);
     }, 500);
