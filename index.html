@@ -2,83 +2,47 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <meta name="theme-color" content="#667eea">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <title>Consultas Bíblicas - net12</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Consultas Bíblicas - NET12</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
         <div class="logo-container">
             <div class="logo">
-                <span class="logo-ne">NE</span><span class="logo-t12">T12</span>
+                <span class="logo-ne">NET</span><span class="logo-t12">12</span>
             </div>
             <div class="title">Consultas Bíblicas</div>
         </div>
         <div class="header-actions">
-            <button class="icon-btn" id="themeToggle" title="Cambiar tema">
-                <span id="themeIcon">🌙</span>
-            </button>
-            <button class="icon-btn" id="historyToggle" title="Ver historial">
-                <span>📜</span>
+            <button class="icon-btn" id="themeToggle" title="Cambiar tema">🌙</button>
+            <button class="icon-btn" id="historyBtn" title="Historial">
+                📜
                 <span class="badge" id="historyBadge">0</span>
             </button>
-            <button class="icon-btn" id="favoritesToggle" title="Favoritos">
-                <span>⭐</span>
-                <span class="badge" id="favoritesBadge">0</span>
+            <button class="icon-btn" id="favBtn" title="Favoritos">
+                ⭐
+                <span class="badge" id="favBadge">0</span>
             </button>
         </div>
     </header>
 
     <div class="main-container">
-        <!-- Panel lateral de historial -->
-        <aside class="side-panel" id="sidePanel">
-            <div class="side-panel-header">
-                <h2 id="sidePanelTitle">📜 Historial</h2>
-                <button class="close-panel" onclick="cerrarPanel()">✕</button>
-            </div>
-            <div class="panel-actions" id="panelActions">
-                <button class="panel-btn" onclick="exportarHistorial()">📥 Exportar</button>
-                <button class="panel-btn danger" onclick="limpiarHistorial()">🗑️ Limpiar</button>
-            </div>
-            <div class="search-panel">
-                <input type="text" id="searchPanel" placeholder="Buscar en historial..." oninput="filtrarPanel()">
-            </div>
-            <div class="side-panel-content" id="sidePanelContent">
-                <div class="empty-state">
-                    <p>Aún no hay consultas</p>
-                </div>
-            </div>
-        </aside>
-
-        <!-- Personaje -->
         <div class="character-section" id="characterSection">
             <div class="character-container">
-                <div class="speech-bubble" id="speechBubble">
-                    ¡Toca el micrófono y hazme tu pregunta! 🎤
-                </div>
+                <div class="speech-bubble" id="speechBubble">¡Toca el micrófono y hazme tu pregunta! 🎤</div>
                 <div class="character-placeholder">
-                    <img src="img/sabio.jpg" alt="THEO" id="characterImage">
+                    <img src="img/sabio.jpg" alt="THEO - Tu hermano en la fe" id="theoImage" onerror="this.src='https://image.qwenlm.ai/public_source/2e0593ec-4784-480f-b28b-cea84a1df756/1268b49a2-383f-4c1b-8cb7-1d3a506d54a7.png'">
                     <div class="talking-waves" id="talkingWaves">
                         <span></span><span></span><span></span><span></span><span></span>
                     </div>
                 </div>
-                <div class="character-name">THEO</div>
-                <div class="character-role">Tu guía bíblico personal</div>
-                
-                <button class="mic-button" id="micButton" onclick="toggleMicrophone()">
-                    <svg class="mic-icon" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
-                        <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
-                        <line x1="12" y1="19" x2="12" y2="23"></line>
-                        <line x1="8" y1="23" x2="16" y2="23"></line>
-                    </svg>
-                    <span id="micText">Preguntar con voz</span>
+                <h2 class="character-name">THEO</h2>
+                <p class="character-role">Tu hermano en la fe</p>
+                <button class="mic-button" id="micBtn">
+                    🎤 Preguntar con voz
                 </button>
-                <div class="mic-status" id="micStatus"></div>
-                
+                <div class="mic-status" id="micStatus">Toca el micrófono para hablar</div>
                 <div class="stats">
                     <div class="stat-item">
                         <span class="stat-number" id="statQuestions">0</span>
@@ -92,69 +56,68 @@
             </div>
         </div>
 
-        <!-- Chat -->
         <div class="chat-section">
             <div class="chat-header-mobile">
-                <button class="mobile-menu-btn" onclick="toggleCharacter()">👴</button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">📖</button>
                 <span class="chat-title-mobile">Consultas Bíblicas</span>
             </div>
-            
             <h1 class="section-title">Pregunta sobre la Biblia</h1>
             <p class="section-subtitle">Haz clic en el micrófono y habla, o escribe tu pregunta</p>
             
             <div class="messages-container" id="messagesContainer">
-                <div class="welcome-message">
-                    <h2>¡Bienvenido! 👋</h2>
-                    <p>Soy tu asistente bíblico. Toca el micrófono y hazme tu pregunta sobre la Biblia.</p>
+                <div class="welcome-message" id="welcomeMessage">
+                    <h2>¡Bienvenido, hermano! 👋</h2>
+                    <p>Soy THEO, tu hermano en la fe. Toca el micrófono y pregúntame lo que quieras sobre la Biblia.</p>
                     <div class="quick-questions">
-                        <span class="quick-question" onclick="enviarPreguntaRapida('¿Qué dice la Biblia sobre el amor?')">¿Qué dice la Biblia sobre el amor?</span>
-                        <span class="quick-question" onclick="enviarPreguntaRapida('¿Cómo puedo tener fe?')">¿Cómo puedo tener fe?</span>
-                        <span class="quick-question" onclick="enviarPreguntaRapida('¿Qué es la salvación?')">¿Qué es la salvación?</span>
-                        <span class="quick-question" onclick="enviarPreguntaRapida('Juan 3:16')">Juan 3:16</span>
-                        <span class="quick-question" onclick="enviarPreguntaRapida('¿Cómo orar?')">¿Cómo orar?</span>
-                        <span class="quick-question" onclick="enviarPreguntaRapida('Dame un versículo de paz')">Dame un versículo de paz</span>
+                        <button class="quick-question" data-q="¿Qué dice la Biblia sobre el amor?">¿Qué dice la Biblia sobre el amor?</button>
+                        <button class="quick-question" data-q="¿Cómo puedo tener fe?">¿Cómo puedo tener fe?</button>
+                        <button class="quick-question" data-q="¿Qué es la salvación?">¿Qué es la salvación?</button>
+                        <button class="quick-question" data-q="Juan 3:16">Juan 3:16</button>
+                        <button class="quick-question" data-q="¿Cómo orar?">¿Cómo orar?</button>
+                        <button class="quick-question" data-q="Dame un versículo de paz">Dame un versículo de paz</button>
                     </div>
                 </div>
             </div>
 
-            <!-- Botón detener voz -->
-            <button class="stop-btn" id="stopBtn" onclick="detenerVoz()" style="display: none;">
-                <span>⏹️</span> Detener voz
-            </button>
-
             <div class="input-container">
-                <input 
-                    type="text" 
-                    class="chat-input" 
-                    id="chatInput" 
-                    placeholder="Escribe tu pregunta..."
-                    autocomplete="off"
-                    inputmode="text"
-                >
-                <button class="send-btn" id="sendBtn" onclick="enviarMensaje()">
+                <input type="text" class="chat-input" id="chatInput" placeholder="Escribe tu pregunta bíblica...">
+                <button class="send-btn" id="sendBtn">
                     <span>Enviar</span>
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <line x1="22" y1="2" x2="11" y2="13"></line>
-                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-                    </svg>
+                    <span>➤</span>
                 </button>
             </div>
         </div>
     </div>
 
-    <!-- Botón flotante de micrófono para móvil -->
-    <button class="fab-mic" id="fabMic" onclick="toggleMicrophone()">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
-            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
-            <line x1="12" y1="19" x2="12" y2="23"></line>
-            <line x1="8" y1="23" x2="16" y2="23"></line>
-        </svg>
-    </button>
+    <div class="overlay" id="overlay"></div>
+
+    <div class="side-panel" id="sidePanel">
+        <div class="side-panel-header">
+            <h2 id="panelTitle">📜 Historial</h2>
+            <button class="close-panel" id="closePanel">✕</button>
+        </div>
+        <div class="panel-actions">
+            <button class="panel-btn" id="exportBtn">📥 Exportar</button>
+            <button class="panel-btn danger" id="clearBtn">🗑️ Limpiar</button>
+        </div>
+        <div class="search-panel">
+            <input type="text" id="searchInput" placeholder="🔍 Buscar en el historial...">
+        </div>
+        <div class="side-panel-content" id="panelContent">
+            <div class="empty-state">
+                <p>Aún no hay consultas</p>
+                <p>¡Toca el micrófono y hazme tu pregunta! 🎤</p>
+            </div>
+        </div>
+    </div>
+
+    <button class="fab-mic" id="fabMic">🎤</button>
+
+    <div class="toast" id="toast"></div>
 
     <footer>
-        <p>&copy; 2024 net12 - Consultas Bíblicas | Reina Valera 1960</p>
-        <p style="margin-top: 10px; font-size: 0.8rem;">"Lámpara es a mis pies tu palabra, y lumbrera a mi camino" - Salmos 119:105</p>
+        <p>© 2026 NET12 - CONSULTAS BÍBLICAS | REINA VALERA 1960</p>
+        <p>"Lámpara es a mis pies tu palabra, y lumbrera a mi camino" - Salmos 119:105</p>
     </footer>
 
     <script src="js/script.js"></script>
